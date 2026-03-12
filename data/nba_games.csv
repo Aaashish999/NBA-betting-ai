@@ -1,0 +1,1274 @@
+date,away_team,away_score,home_team,home_score,home_won,total_points,point_diff
+"Tue, Oct 24, 2023",Los Angeles Lakers,107,Denver Nuggets,119,1,226,12
+"Tue, Oct 24, 2023",Phoenix Suns,108,Golden State Warriors,104,0,212,-4
+"Wed, Oct 25, 2023",Houston Rockets,86,Orlando Magic,116,1,202,30
+"Wed, Oct 25, 2023",Boston Celtics,108,New York Knicks,104,0,212,-4
+"Wed, Oct 25, 2023",Washington Wizards,120,Indiana Pacers,143,1,263,23
+"Wed, Oct 25, 2023",Atlanta Hawks,110,Charlotte Hornets,116,1,226,6
+"Wed, Oct 25, 2023",Detroit Pistons,102,Miami Heat,103,1,205,1
+"Wed, Oct 25, 2023",Minnesota Timberwolves,94,Toronto Raptors,97,1,191,3
+"Wed, Oct 25, 2023",Cleveland Cavaliers,114,Brooklyn Nets,113,0,227,-1
+"Wed, Oct 25, 2023",New Orleans Pelicans,111,Memphis Grizzlies,104,0,215,-7
+"Wed, Oct 25, 2023",Oklahoma City Thunder,124,Chicago Bulls,104,0,228,-20
+"Wed, Oct 25, 2023",Sacramento Kings,130,Utah Jazz,114,0,244,-16
+"Wed, Oct 25, 2023",Dallas Mavericks,126,San Antonio Spurs,119,0,245,-7
+"Wed, Oct 25, 2023",Portland Trail Blazers,111,Los Angeles Clippers,123,1,234,12
+"Thu, Oct 26, 2023",Philadelphia 76ers,117,Milwaukee Bucks,118,1,235,1
+"Thu, Oct 26, 2023",Phoenix Suns,95,Los Angeles Lakers,100,1,195,5
+"Fri, Oct 27, 2023",Denver Nuggets,108,Memphis Grizzlies,104,0,212,-4
+"Fri, Oct 27, 2023",Detroit Pistons,111,Charlotte Hornets,99,0,210,-12
+"Fri, Oct 27, 2023",New York Knicks,126,Atlanta Hawks,120,0,246,-6
+"Fri, Oct 27, 2023",Oklahoma City Thunder,108,Cleveland Cavaliers,105,0,213,-3
+"Fri, Oct 27, 2023",Miami Heat,111,Boston Celtics,119,1,230,8
+"Fri, Oct 27, 2023",Toronto Raptors,103,Chicago Bulls,104,1,207,1
+"Fri, Oct 27, 2023",Houston Rockets,122,San Antonio Spurs,126,1,248,4
+"Fri, Oct 27, 2023",Brooklyn Nets,120,Dallas Mavericks,125,1,245,5
+"Fri, Oct 27, 2023",Los Angeles Clippers,118,Utah Jazz,120,1,238,2
+"Fri, Oct 27, 2023",Orlando Magic,102,Portland Trail Blazers,97,0,199,-5
+"Fri, Oct 27, 2023",Golden State Warriors,122,Sacramento Kings,114,0,236,-8
+"Sat, Oct 28, 2023",Chicago Bulls,102,Detroit Pistons,118,1,220,16
+"Sat, Oct 28, 2023",Memphis Grizzlies,106,Washington Wizards,113,1,219,7
+"Sat, Oct 28, 2023",New York Knicks,87,New Orleans Pelicans,96,1,183,9
+"Sat, Oct 28, 2023",Indiana Pacers,125,Cleveland Cavaliers,113,0,238,-12
+"Sat, Oct 28, 2023",Philadelphia 76ers,114,Toronto Raptors,107,0,221,-7
+"Sat, Oct 28, 2023",Miami Heat,90,Minnesota Timberwolves,106,1,196,16
+"Sat, Oct 28, 2023",Utah Jazz,104,Phoenix Suns,126,1,230,22
+"Sun, Oct 29, 2023",Denver Nuggets,128,Oklahoma City Thunder,95,0,223,-33
+"Sun, Oct 29, 2023",Golden State Warriors,106,Houston Rockets,95,0,201,-11
+"Sun, Oct 29, 2023",Atlanta Hawks,127,Milwaukee Bucks,110,0,237,-17
+"Sun, Oct 29, 2023",Portland Trail Blazers,98,Philadelphia 76ers,126,1,224,28
+"Sun, Oct 29, 2023",San Antonio Spurs,83,Los Angeles Clippers,123,1,206,40
+"Sun, Oct 29, 2023",Los Angeles Lakers,127,Sacramento Kings,132,1,259,5
+"Mon, Oct 30, 2023",Chicago Bulls,112,Indiana Pacers,105,0,217,-7
+"Mon, Oct 30, 2023",Boston Celtics,126,Washington Wizards,107,0,233,-19
+"Mon, Oct 30, 2023",Brooklyn Nets,133,Charlotte Hornets,121,0,254,-12
+"Mon, Oct 30, 2023",Portland Trail Blazers,99,Toronto Raptors,91,0,190,-8
+"Mon, Oct 30, 2023",Minnesota Timberwolves,113,Atlanta Hawks,127,1,240,14
+"Mon, Oct 30, 2023",Dallas Mavericks,125,Memphis Grizzlies,110,0,235,-15
+"Mon, Oct 30, 2023",Miami Heat,114,Milwaukee Bucks,122,1,236,8
+"Mon, Oct 30, 2023",Golden State Warriors,130,New Orleans Pelicans,102,0,232,-28
+"Mon, Oct 30, 2023",Detroit Pistons,112,Oklahoma City Thunder,124,1,236,12
+"Mon, Oct 30, 2023",Utah Jazz,102,Denver Nuggets,110,1,212,8
+"Mon, Oct 30, 2023",Orlando Magic,103,Los Angeles Lakers,106,1,209,3
+"Tue, Oct 31, 2023",New York Knicks,109,Cleveland Cavaliers,91,0,200,-18
+"Tue, Oct 31, 2023",San Antonio Spurs,115,Phoenix Suns,114,0,229,-1
+"Tue, Oct 31, 2023",Orlando Magic,102,Los Angeles Clippers,118,1,220,16
+"Wed, Nov 1, 2023",Portland Trail Blazers,110,Detroit Pistons,101,0,211,-9
+"Wed, Nov 1, 2023",Milwaukee Bucks,111,Toronto Raptors,130,1,241,19
+"Wed, Nov 1, 2023",Washington Wizards,121,Atlanta Hawks,130,1,251,9
+"Wed, Nov 1, 2023",Indiana Pacers,104,Boston Celtics,155,1,259,51
+"Wed, Nov 1, 2023",Brooklyn Nets,109,Miami Heat,105,0,214,-4
+"Wed, Nov 1, 2023",Cleveland Cavaliers,95,New York Knicks,89,0,184,-6
+"Wed, Nov 1, 2023",New Orleans Pelicans,110,Oklahoma City Thunder,106,0,216,-4
+"Wed, Nov 1, 2023",Charlotte Hornets,119,Houston Rockets,128,1,247,9
+"Wed, Nov 1, 2023",Denver Nuggets,89,Minnesota Timberwolves,110,1,199,21
+"Wed, Nov 1, 2023",Chicago Bulls,105,Dallas Mavericks,114,1,219,9
+"Wed, Nov 1, 2023",Memphis Grizzlies,109,Utah Jazz,133,1,242,24
+"Wed, Nov 1, 2023",Sacramento Kings,101,Golden State Warriors,102,1,203,1
+"Wed, Nov 1, 2023",Los Angeles Clippers,125,Los Angeles Lakers,130,1,255,5
+"Thu, Nov 2, 2023",Toronto Raptors,99,Philadelphia 76ers,114,1,213,15
+"Thu, Nov 2, 2023",Detroit Pistons,116,New Orleans Pelicans,125,1,241,9
+"Thu, Nov 2, 2023",Orlando Magic,115,Utah Jazz,113,0,228,-2
+"Thu, Nov 2, 2023",San Antonio Spurs,132,Phoenix Suns,121,0,253,-11
+"Fri, Nov 3, 2023",Cleveland Cavaliers,116,Indiana Pacers,121,1,237,5
+"Fri, Nov 3, 2023",New York Knicks,105,Milwaukee Bucks,110,1,215,5
+"Fri, Nov 3, 2023",Brooklyn Nets,109,Chicago Bulls,107,0,216,-2
+"Fri, Nov 3, 2023",Washington Wizards,114,Miami Heat,121,1,235,7
+"Fri, Nov 3, 2023",Golden State Warriors,141,Oklahoma City Thunder,139,0,280,-2
+"Fri, Nov 3, 2023",Dallas Mavericks,114,Denver Nuggets,125,1,239,11
+"Fri, Nov 3, 2023",Memphis Grizzlies,113,Portland Trail Blazers,115,1,228,2
+"Sat, Nov 4, 2023",Phoenix Suns,100,Philadelphia 76ers,112,1,212,12
+"Sat, Nov 4, 2023",Charlotte Hornets,125,Indiana Pacers,124,0,249,-1
+"Sat, Nov 4, 2023",Atlanta Hawks,123,New Orleans Pelicans,105,0,228,-18
+"Sat, Nov 4, 2023",Los Angeles Lakers,101,Orlando Magic,120,1,221,19
+"Sat, Nov 4, 2023",Boston Celtics,124,Brooklyn Nets,114,0,238,-10
+"Sat, Nov 4, 2023",Sacramento Kings,89,Houston Rockets,107,1,196,18
+"Sat, Nov 4, 2023",Utah Jazz,95,Minnesota Timberwolves,123,1,218,28
+"Sat, Nov 4, 2023",Chicago Bulls,101,Denver Nuggets,123,1,224,22
+"Sun, Nov 5, 2023",Phoenix Suns,120,Detroit Pistons,106,0,226,-14
+"Sun, Nov 5, 2023",Toronto Raptors,123,San Antonio Spurs,116,0,239,-7
+"Sun, Nov 5, 2023",Golden State Warriors,104,Cleveland Cavaliers,115,1,219,11
+"Sun, Nov 5, 2023",Charlotte Hornets,118,Dallas Mavericks,124,1,242,6
+"Sun, Nov 5, 2023",Memphis Grizzlies,112,Portland Trail Blazers,100,0,212,-12
+"Mon, Nov 6, 2023",Golden State Warriors,120,Detroit Pistons,109,0,229,-11
+"Mon, Nov 6, 2023",San Antonio Spurs,111,Indiana Pacers,152,1,263,41
+"Mon, Nov 6, 2023",Dallas Mavericks,117,Orlando Magic,102,0,219,-15
+"Mon, Nov 6, 2023",Washington Wizards,128,Philadelphia 76ers,146,1,274,18
+"Mon, Nov 6, 2023",Milwaukee Bucks,129,Brooklyn Nets,125,0,254,-4
+"Mon, Nov 6, 2023",Los Angeles Lakers,107,Miami Heat,108,1,215,1
+"Mon, Nov 6, 2023",Los Angeles Clippers,97,New York Knicks,111,1,208,14
+"Mon, Nov 6, 2023",Utah Jazz,113,Chicago Bulls,130,1,243,17
+"Mon, Nov 6, 2023",Sacramento Kings,97,Houston Rockets,122,1,219,25
+"Mon, Nov 6, 2023",Boston Celtics,109,Minnesota Timberwolves,114,1,223,5
+"Mon, Nov 6, 2023",Atlanta Hawks,117,Oklahoma City Thunder,126,1,243,9
+"Mon, Nov 6, 2023",New Orleans Pelicans,116,Denver Nuggets,134,1,250,18
+"Wed, Nov 8, 2023",Washington Wizards,132,Charlotte Hornets,116,0,248,-16
+"Wed, Nov 8, 2023",Utah Jazz,118,Indiana Pacers,134,1,252,16
+"Wed, Nov 8, 2023",Boston Celtics,103,Philadelphia 76ers,106,1,209,3
+"Wed, Nov 8, 2023",Los Angeles Clippers,93,Brooklyn Nets,100,1,193,7
+"Wed, Nov 8, 2023",San Antonio Spurs,105,New York Knicks,126,1,231,21
+"Wed, Nov 8, 2023",Phoenix Suns,116,Chicago Bulls,115,0,231,-1
+"Wed, Nov 8, 2023",Los Angeles Lakers,94,Houston Rockets,128,1,222,34
+"Wed, Nov 8, 2023",Miami Heat,108,Memphis Grizzlies,102,0,210,-6
+"Wed, Nov 8, 2023",Detroit Pistons,118,Milwaukee Bucks,120,1,238,2
+"Wed, Nov 8, 2023",New Orleans Pelicans,101,Minnesota Timberwolves,122,1,223,21
+"Wed, Nov 8, 2023",Cleveland Cavaliers,120,Oklahoma City Thunder,128,1,248,8
+"Wed, Nov 8, 2023",Toronto Raptors,127,Dallas Mavericks,116,0,243,-11
+"Wed, Nov 8, 2023",Golden State Warriors,105,Denver Nuggets,108,1,213,3
+"Wed, Nov 8, 2023",Portland Trail Blazers,118,Sacramento Kings,121,1,239,3
+"Thu, Nov 9, 2023",Milwaukee Bucks,124,Indiana Pacers,126,1,250,2
+"Thu, Nov 9, 2023",Atlanta Hawks,120,Orlando Magic,119,0,239,-1
+"Fri, Nov 10, 2023",Philadelphia 76ers,114,Detroit Pistons,106,0,220,-8
+"Fri, Nov 10, 2023",Charlotte Hornets,124,Washington Wizards,117,0,241,-7
+"Fri, Nov 10, 2023",Brooklyn Nets,107,Boston Celtics,121,1,228,14
+"Fri, Nov 10, 2023",New Orleans Pelicans,101,Houston Rockets,104,1,205,3
+"Fri, Nov 10, 2023",Utah Jazz,127,Memphis Grizzlies,121,0,248,-6
+"Fri, Nov 10, 2023",Minnesota Timberwolves,117,San Antonio Spurs,110,0,227,-7
+"Fri, Nov 10, 2023",Los Angeles Clippers,126,Dallas Mavericks,144,1,270,18
+"Fri, Nov 10, 2023",Los Angeles Lakers,122,Phoenix Suns,119,0,241,-3
+"Fri, Nov 10, 2023",Oklahoma City Thunder,98,Sacramento Kings,105,1,203,7
+"Sat, Nov 11, 2023",Milwaukee Bucks,97,Orlando Magic,112,1,209,15
+"Sat, Nov 11, 2023",Toronto Raptors,94,Boston Celtics,117,1,211,23
+"Sat, Nov 11, 2023",Miami Heat,117,Atlanta Hawks,109,0,226,-8
+"Sat, Nov 11, 2023",Cleveland Cavaliers,118,Golden State Warriors,110,0,228,-8
+"Sun, Nov 12, 2023",Charlotte Hornets,107,New York Knicks,129,1,236,22
+"Sun, Nov 12, 2023",Washington Wizards,94,Brooklyn Nets,102,1,196,8
+"Sun, Nov 12, 2023",Memphis Grizzlies,105,Los Angeles Clippers,101,0,206,-4
+"Sun, Nov 12, 2023",Indiana Pacers,126,Philadelphia 76ers,137,1,263,11
+"Sun, Nov 12, 2023",Detroit Pistons,108,Chicago Bulls,119,1,227,11
+"Sun, Nov 12, 2023",Denver Nuggets,104,Houston Rockets,107,1,211,3
+"Sun, Nov 12, 2023",Dallas Mavericks,136,New Orleans Pelicans,124,0,260,-12
+"Sun, Nov 12, 2023",Miami Heat,118,San Antonio Spurs,113,0,231,-5
+"Sun, Nov 12, 2023",Oklahoma City Thunder,111,Phoenix Suns,99,0,210,-12
+"Sun, Nov 12, 2023",Minnesota Timberwolves,116,Golden State Warriors,110,0,226,-6
+"Sun, Nov 12, 2023",Portland Trail Blazers,110,Los Angeles Lakers,116,1,226,6
+"Mon, Nov 13, 2023",New York Knicks,98,Boston Celtics,114,1,212,16
+"Mon, Nov 13, 2023",Washington Wizards,107,Toronto Raptors,111,1,218,4
+"Mon, Nov 13, 2023",Chicago Bulls,109,Milwaukee Bucks,118,1,227,9
+"Mon, Nov 13, 2023",Cleveland Cavaliers,120,Sacramento Kings,132,1,252,12
+"Tue, Nov 14, 2023",Miami Heat,111,Charlotte Hornets,105,0,216,-6
+"Tue, Nov 14, 2023",Atlanta Hawks,126,Detroit Pistons,120,0,246,-6
+"Tue, Nov 14, 2023",Indiana Pacers,132,Philadelphia 76ers,126,0,258,-6
+"Tue, Nov 14, 2023",Orlando Magic,104,Brooklyn Nets,124,1,228,20
+"Tue, Nov 14, 2023",San Antonio Spurs,87,Oklahoma City Thunder,123,1,210,36
+"Tue, Nov 14, 2023",Dallas Mavericks,110,New Orleans Pelicans,131,1,241,21
+"Tue, Nov 14, 2023",Portland Trail Blazers,99,Utah Jazz,115,1,214,16
+"Tue, Nov 14, 2023",Los Angeles Clippers,108,Denver Nuggets,111,1,219,3
+"Tue, Nov 14, 2023",Minnesota Timberwolves,104,Golden State Warriors,101,0,205,-3
+"Tue, Nov 14, 2023",Memphis Grizzlies,107,Los Angeles Lakers,134,1,241,27
+"Wed, Nov 15, 2023",Dallas Mavericks,130,Washington Wizards,117,0,247,-13
+"Wed, Nov 15, 2023",New York Knicks,116,Atlanta Hawks,114,0,230,-2
+"Wed, Nov 15, 2023",Boston Celtics,117,Philadelphia 76ers,107,0,224,-10
+"Wed, Nov 15, 2023",Milwaukee Bucks,128,Toronto Raptors,112,0,240,-16
+"Wed, Nov 15, 2023",Orlando Magic,96,Chicago Bulls,94,0,190,-2
+"Wed, Nov 15, 2023",Minnesota Timberwolves,115,Phoenix Suns,133,1,248,18
+"Wed, Nov 15, 2023",Sacramento Kings,125,Los Angeles Lakers,110,0,235,-15
+"Wed, Nov 15, 2023",Cleveland Cavaliers,109,Portland Trail Blazers,95,0,204,-14
+"Thu, Nov 16, 2023",Brooklyn Nets,115,Miami Heat,122,1,237,7
+"Thu, Nov 16, 2023",Oklahoma City Thunder,128,Golden State Warriors,109,0,237,-19
+"Fri, Nov 17, 2023",Milwaukee Bucks,130,Charlotte Hornets,99,0,229,-31
+"Fri, Nov 17, 2023",New York Knicks,120,Washington Wizards,99,0,219,-21
+"Fri, Nov 17, 2023",Philadelphia 76ers,126,Atlanta Hawks,116,0,242,-10
+"Fri, Nov 17, 2023",Detroit Pistons,100,Cleveland Cavaliers,108,1,208,8
+"Fri, Nov 17, 2023",Sacramento Kings,129,San Antonio Spurs,120,0,249,-9
+"Fri, Nov 17, 2023",Boston Celtics,108,Toronto Raptors,105,0,213,-3
+"Fri, Nov 17, 2023",Orlando Magic,103,Chicago Bulls,97,0,200,-6
+"Fri, Nov 17, 2023",Denver Nuggets,110,New Orleans Pelicans,115,1,225,5
+"Fri, Nov 17, 2023",Los Angeles Lakers,107,Portland Trail Blazers,95,0,202,-12
+"Fri, Nov 17, 2023",Phoenix Suns,131,Utah Jazz,128,0,259,-3
+"Fri, Nov 17, 2023",Houston Rockets,100,Los Angeles Clippers,106,1,206,6
+"Sat, Nov 18, 2023",New York Knicks,122,Charlotte Hornets,108,0,230,-14
+"Sat, Nov 18, 2023",Minnesota Timberwolves,121,New Orleans Pelicans,120,0,241,-1
+"Sat, Nov 18, 2023",Miami Heat,97,Chicago Bulls,102,1,199,5
+"Sat, Nov 18, 2023",Dallas Mavericks,125,Milwaukee Bucks,132,1,257,7
+"Sat, Nov 18, 2023",Memphis Grizzlies,120,San Antonio Spurs,108,0,228,-12
+"Sat, Nov 18, 2023",Oklahoma City Thunder,130,Golden State Warriors,123,0,253,-7
+"Sun, Nov 19, 2023",Philadelphia 76ers,121,Brooklyn Nets,99,0,220,-22
+"Sun, Nov 19, 2023",Detroit Pistons,113,Toronto Raptors,142,1,255,29
+"Sun, Nov 19, 2023",Orlando Magic,128,Indiana Pacers,116,0,244,-12
+"Sun, Nov 19, 2023",Denver Nuggets,109,Cleveland Cavaliers,121,1,230,12
+"Sun, Nov 19, 2023",Sacramento Kings,129,Dallas Mavericks,113,0,242,-16
+"Sun, Nov 19, 2023",Boston Celtics,102,Memphis Grizzlies,100,0,202,-2
+"Sun, Nov 19, 2023",Phoenix Suns,140,Utah Jazz,137,0,277,-3
+"Sun, Nov 19, 2023",Oklahoma City Thunder,134,Portland Trail Blazers,91,0,225,-43
+"Sun, Nov 19, 2023",Houston Rockets,104,Los Angeles Lakers,105,1,209,1
+"Mon, Nov 20, 2023",Boston Celtics,118,Charlotte Hornets,121,1,239,3
+"Mon, Nov 20, 2023",Denver Nuggets,107,Detroit Pistons,103,0,210,-4
+"Mon, Nov 20, 2023",Milwaukee Bucks,142,Washington Wizards,129,0,271,-13
+"Mon, Nov 20, 2023",Miami Heat,118,Chicago Bulls,100,0,218,-18
+"Mon, Nov 20, 2023",New York Knicks,100,Minnesota Timberwolves,117,1,217,17
+"Mon, Nov 20, 2023",Sacramento Kings,93,New Orleans Pelicans,129,1,222,36
+"Mon, Nov 20, 2023",Los Angeles Clippers,124,San Antonio Spurs,99,0,223,-25
+"Mon, Nov 20, 2023",Houston Rockets,116,Golden State Warriors,121,1,237,5
+"Tue, Nov 21, 2023",Toronto Raptors,107,Orlando Magic,126,1,233,19
+"Tue, Nov 21, 2023",Indiana Pacers,157,Atlanta Hawks,152,0,309,-5
+"Tue, Nov 21, 2023",Cleveland Cavaliers,122,Philadelphia 76ers,119,0,241,-3
+"Tue, Nov 21, 2023",Portland Trail Blazers,107,Phoenix Suns,120,1,227,13
+"Tue, Nov 21, 2023",Utah Jazz,99,Los Angeles Lakers,131,1,230,32
+"Wed, Nov 22, 2023",Washington Wizards,114,Charlotte Hornets,117,1,231,3
+"Wed, Nov 22, 2023",Denver Nuggets,119,Orlando Magic,124,1,243,5
+"Wed, Nov 22, 2023",Brooklyn Nets,145,Atlanta Hawks,147,1,292,2
+"Wed, Nov 22, 2023",Milwaukee Bucks,116,Boston Celtics,119,1,235,3
+"Wed, Nov 22, 2023",Miami Heat,129,Cleveland Cavaliers,96,0,225,-33
+"Wed, Nov 22, 2023",Toronto Raptors,132,Indiana Pacers,131,0,263,-1
+"Wed, Nov 22, 2023",Memphis Grizzlies,91,Houston Rockets,111,1,202,20
+"Wed, Nov 22, 2023",Philadelphia 76ers,99,Minnesota Timberwolves,112,1,211,13
+"Wed, Nov 22, 2023",Sacramento Kings,112,New Orleans Pelicans,117,1,229,5
+"Wed, Nov 22, 2023",Chicago Bulls,102,Oklahoma City Thunder,116,1,218,14
+"Wed, Nov 22, 2023",Los Angeles Clippers,109,San Antonio Spurs,102,0,211,-7
+"Wed, Nov 22, 2023",Golden State Warriors,115,Phoenix Suns,123,1,238,8
+"Wed, Nov 22, 2023",Utah Jazz,105,Portland Trail Blazers,121,1,226,16
+"Wed, Nov 22, 2023",Dallas Mavericks,104,Los Angeles Lakers,101,0,205,-3
+"Fri, Nov 24, 2023",Boston Celtics,96,Orlando Magic,113,1,209,17
+"Fri, Nov 24, 2023",Phoenix Suns,110,Memphis Grizzlies,89,0,199,-21
+"Fri, Nov 24, 2023",Miami Heat,98,New York Knicks,100,1,198,2
+"Fri, Nov 24, 2023",Chicago Bulls,108,Toronto Raptors,121,1,229,13
+"Fri, Nov 24, 2023",Denver Nuggets,86,Houston Rockets,105,1,191,19
+"Fri, Nov 24, 2023",Detroit Pistons,113,Indiana Pacers,136,1,249,23
+"Fri, Nov 24, 2023",Washington Wizards,128,Milwaukee Bucks,131,1,259,3
+"Fri, Nov 24, 2023",Sacramento Kings,124,Minnesota Timberwolves,111,0,235,-13
+"Fri, Nov 24, 2023",San Antonio Spurs,112,Golden State Warriors,118,1,230,6
+"Fri, Nov 24, 2023",New Orleans Pelicans,116,Los Angeles Clippers,106,0,222,-10
+"Sat, Nov 25, 2023",Philadelphia 76ers,127,Oklahoma City Thunder,123,0,250,-4
+"Sat, Nov 25, 2023",Miami Heat,97,Brooklyn Nets,112,1,209,15
+"Sat, Nov 25, 2023",Atlanta Hawks,136,Washington Wizards,108,0,244,-28
+"Sat, Nov 25, 2023",Los Angeles Lakers,121,Cleveland Cavaliers,115,0,236,-6
+"Sat, Nov 25, 2023",New Orleans Pelicans,100,Utah Jazz,105,1,205,5
+"Sat, Nov 25, 2023",Dallas Mavericks,88,Los Angeles Clippers,107,1,195,19
+"Sun, Nov 26, 2023",Portland Trail Blazers,102,Milwaukee Bucks,108,1,210,6
+"Sun, Nov 26, 2023",Atlanta Hawks,103,Boston Celtics,113,1,216,10
+"Sun, Nov 26, 2023",Minnesota Timberwolves,119,Memphis Grizzlies,97,0,216,-22
+"Sun, Nov 26, 2023",Phoenix Suns,116,New York Knicks,113,0,229,-3
+"Sun, Nov 26, 2023",Charlotte Hornets,117,Orlando Magic,130,1,247,13
+"Sun, Nov 26, 2023",Chicago Bulls,109,Brooklyn Nets,118,1,227,9
+"Sun, Nov 26, 2023",Toronto Raptors,102,Cleveland Cavaliers,105,1,207,3
+"Sun, Nov 26, 2023",San Antonio Spurs,120,Denver Nuggets,132,1,252,12
+"Mon, Nov 27, 2023",Washington Wizards,126,Detroit Pistons,107,0,233,-19
+"Mon, Nov 27, 2023",Portland Trail Blazers,114,Indiana Pacers,110,0,224,-4
+"Mon, Nov 27, 2023",Los Angeles Lakers,94,Philadelphia 76ers,138,1,232,44
+"Mon, Nov 27, 2023",New Orleans Pelicans,112,Utah Jazz,114,1,226,2
+"Mon, Nov 27, 2023",Denver Nuggets,113,Los Angeles Clippers,104,0,217,-9
+"Tue, Nov 28, 2023",Chicago Bulls,97,Boston Celtics,124,1,221,27
+"Tue, Nov 28, 2023",Toronto Raptors,103,Brooklyn Nets,115,1,218,12
+"Tue, Nov 28, 2023",Atlanta Hawks,105,Cleveland Cavaliers,128,1,233,23
+"Tue, Nov 28, 2023",Milwaukee Bucks,131,Miami Heat,124,0,255,-7
+"Tue, Nov 28, 2023",Charlotte Hornets,91,New York Knicks,115,1,206,24
+"Tue, Nov 28, 2023",Oklahoma City Thunder,103,Minnesota Timberwolves,106,1,209,3
+"Tue, Nov 28, 2023",Houston Rockets,115,Dallas Mavericks,121,1,236,6
+"Tue, Nov 28, 2023",Golden State Warriors,123,Sacramento Kings,124,1,247,1
+"Wed, Nov 29, 2023",Los Angeles Lakers,133,Detroit Pistons,107,0,240,-26
+"Wed, Nov 29, 2023",Washington Wizards,120,Orlando Magic,139,1,259,19
+"Wed, Nov 29, 2023",Phoenix Suns,105,Toronto Raptors,112,1,217,7
+"Wed, Nov 29, 2023",Utah Jazz,91,Memphis Grizzlies,105,1,196,14
+"Wed, Nov 29, 2023",Philadelphia 76ers,114,New Orleans Pelicans,124,1,238,10
+"Wed, Nov 29, 2023",Houston Rockets,124,Denver Nuggets,134,1,258,10
+"Wed, Nov 29, 2023",Los Angeles Clippers,131,Sacramento Kings,117,0,248,-14
+"Thu, Nov 30, 2023",Portland Trail Blazers,103,Cleveland Cavaliers,95,0,198,-8
+"Thu, Nov 30, 2023",Charlotte Hornets,129,Brooklyn Nets,128,0,257,-1
+"Thu, Nov 30, 2023",Indiana Pacers,132,Miami Heat,142,1,274,10
+"Thu, Nov 30, 2023",Detroit Pistons,112,New York Knicks,118,1,230,6
+"Thu, Nov 30, 2023",Milwaukee Bucks,113,Chicago Bulls,120,1,233,7
+"Thu, Nov 30, 2023",Utah Jazz,90,Minnesota Timberwolves,101,1,191,11
+"Thu, Nov 30, 2023",Los Angeles Lakers,110,Oklahoma City Thunder,133,1,243,23
+"Thu, Nov 30, 2023",Atlanta Hawks,137,San Antonio Spurs,135,0,272,-2
+"Thu, Nov 30, 2023",Los Angeles Clippers,114,Golden State Warriors,120,1,234,6
+"Fri, Dec 1, 2023",Washington Wizards,125,Orlando Magic,130,1,255,5
+"Fri, Dec 1, 2023",Philadelphia 76ers,119,Boston Celtics,125,1,244,6
+"Fri, Dec 1, 2023",Memphis Grizzlies,108,Dallas Mavericks,94,0,202,-14
+"Fri, Dec 1, 2023",New York Knicks,119,Toronto Raptors,106,0,225,-13
+"Fri, Dec 1, 2023",San Antonio Spurs,106,New Orleans Pelicans,121,1,227,15
+"Fri, Dec 1, 2023",Denver Nuggets,119,Phoenix Suns,111,0,230,-8
+"Sat, Dec 2, 2023",Golden State Warriors,112,Los Angeles Clippers,113,1,225,1
+"Sat, Dec 2, 2023",Minnesota Timberwolves,123,Charlotte Hornets,117,0,240,-6
+"Sat, Dec 2, 2023",Orlando Magic,101,Brooklyn Nets,129,1,230,28
+"Sat, Dec 2, 2023",Cleveland Cavaliers,110,Detroit Pistons,101,0,211,-9
+"Sat, Dec 2, 2023",New Orleans Pelicans,118,Chicago Bulls,124,1,242,6
+"Sat, Dec 2, 2023",Indiana Pacers,144,Miami Heat,129,0,273,-15
+"Sat, Dec 2, 2023",Atlanta Hawks,121,Milwaukee Bucks,132,1,253,11
+"Sat, Dec 2, 2023",Oklahoma City Thunder,126,Dallas Mavericks,120,0,246,-6
+"Sat, Dec 2, 2023",Memphis Grizzlies,109,Phoenix Suns,116,1,225,7
+"Sat, Dec 2, 2023",Portland Trail Blazers,113,Utah Jazz,118,1,231,5
+"Sat, Dec 2, 2023",Denver Nuggets,117,Sacramento Kings,123,1,240,6
+"Sat, Dec 2, 2023",Houston Rockets,97,Los Angeles Lakers,107,1,204,10
+"Mon, Dec 4, 2023",Boston Celtics,112,Indiana Pacers,122,1,234,10
+"Mon, Dec 4, 2023",New Orleans Pelicans,127,Sacramento Kings,117,0,244,-10
+"Tue, Dec 5, 2023",New York Knicks,122,Milwaukee Bucks,146,1,268,24
+"Tue, Dec 5, 2023",Phoenix Suns,103,Los Angeles Lakers,106,1,209,3
+"Wed, Dec 6, 2023",Orlando Magic,111,Cleveland Cavaliers,121,1,232,10
+"Wed, Dec 6, 2023",Memphis Grizzlies,116,Detroit Pistons,102,0,218,-14
+"Wed, Dec 6, 2023",Philadelphia 76ers,131,Washington Wizards,126,0,257,-5
+"Wed, Dec 6, 2023",Brooklyn Nets,114,Atlanta Hawks,113,0,227,-1
+"Wed, Dec 6, 2023",San Antonio Spurs,94,Minnesota Timberwolves,102,1,196,8
+"Wed, Dec 6, 2023",Miami Heat,112,Toronto Raptors,103,0,215,-9
+"Wed, Dec 6, 2023",Charlotte Hornets,100,Chicago Bulls,111,1,211,11
+"Wed, Dec 6, 2023",Oklahoma City Thunder,101,Houston Rockets,110,1,211,9
+"Wed, Dec 6, 2023",Utah Jazz,97,Dallas Mavericks,147,1,244,50
+"Wed, Dec 6, 2023",Portland Trail Blazers,106,Golden State Warriors,110,1,216,4
+"Wed, Dec 6, 2023",Denver Nuggets,102,Los Angeles Clippers,111,1,213,9
+"Thu, Dec 7, 2023",Indiana Pacers,128,Milwaukee Bucks,119,0,247,-9
+"Thu, Dec 7, 2023",New Orleans Pelicans,89,Los Angeles Lakers,133,1,222,44
+"Fri, Dec 8, 2023",Toronto Raptors,116,Charlotte Hornets,119,1,235,3
+"Fri, Dec 8, 2023",Detroit Pistons,91,Orlando Magic,123,1,214,32
+"Fri, Dec 8, 2023",Atlanta Hawks,114,Philadelphia 76ers,125,1,239,11
+"Fri, Dec 8, 2023",New York Knicks,123,Boston Celtics,133,1,256,10
+"Fri, Dec 8, 2023",Washington Wizards,97,Brooklyn Nets,124,1,221,27
+"Fri, Dec 8, 2023",Minnesota Timberwolves,127,Memphis Grizzlies,103,0,230,-24
+"Fri, Dec 8, 2023",Cleveland Cavaliers,111,Miami Heat,99,0,210,-12
+"Fri, Dec 8, 2023",Golden State Warriors,136,Oklahoma City Thunder,138,1,274,2
+"Fri, Dec 8, 2023",Chicago Bulls,121,San Antonio Spurs,112,0,233,-9
+"Fri, Dec 8, 2023",Houston Rockets,114,Denver Nuggets,106,0,220,-8
+"Fri, Dec 8, 2023",Sacramento Kings,114,Phoenix Suns,106,0,220,-8
+"Fri, Dec 8, 2023",Dallas Mavericks,125,Portland Trail Blazers,112,0,237,-13
+"Fri, Dec 8, 2023",Los Angeles Clippers,117,Utah Jazz,103,0,220,-14
+"Sat, Dec 9, 2023",Indiana Pacers,109,Los Angeles Lakers,123,1,232,14
+"Mon, Dec 11, 2023",Miami Heat,116,Charlotte Hornets,114,0,230,-2
+"Mon, Dec 11, 2023",Indiana Pacers,131,Detroit Pistons,123,0,254,-8
+"Mon, Dec 11, 2023",Cleveland Cavaliers,94,Orlando Magic,104,1,198,10
+"Mon, Dec 11, 2023",Washington Wizards,101,Philadelphia 76ers,146,1,247,45
+"Mon, Dec 11, 2023",Denver Nuggets,129,Atlanta Hawks,122,0,251,-7
+"Mon, Dec 11, 2023",Toronto Raptors,130,New York Knicks,136,1,266,6
+"Mon, Dec 11, 2023",San Antonio Spurs,82,Houston Rockets,93,1,175,11
+"Mon, Dec 11, 2023",Dallas Mavericks,120,Memphis Grizzlies,113,0,233,-7
+"Mon, Dec 11, 2023",Chicago Bulls,129,Milwaukee Bucks,133,1,262,4
+"Mon, Dec 11, 2023",Minnesota Timberwolves,107,New Orleans Pelicans,121,1,228,14
+"Mon, Dec 11, 2023",Utah Jazz,120,Oklahoma City Thunder,134,1,254,14
+"Mon, Dec 11, 2023",Brooklyn Nets,118,Sacramento Kings,131,1,249,13
+"Mon, Dec 11, 2023",Portland Trail Blazers,127,Los Angeles Clippers,132,1,259,5
+"Tue, Dec 12, 2023",Cleveland Cavaliers,113,Boston Celtics,120,1,233,7
+"Tue, Dec 12, 2023",Los Angeles Lakers,125,Dallas Mavericks,127,1,252,2
+"Tue, Dec 12, 2023",Denver Nuggets,114,Chicago Bulls,106,0,220,-8
+"Tue, Dec 12, 2023",Golden State Warriors,116,Phoenix Suns,119,1,235,3
+"Tue, Dec 12, 2023",Sacramento Kings,99,Los Angeles Clippers,119,1,218,20
+"Wed, Dec 13, 2023",Philadelphia 76ers,129,Detroit Pistons,111,0,240,-18
+"Wed, Dec 13, 2023",New Orleans Pelicans,142,Washington Wizards,122,0,264,-20
+"Wed, Dec 13, 2023",Charlotte Hornets,104,Miami Heat,115,1,219,11
+"Wed, Dec 13, 2023",Atlanta Hawks,128,Toronto Raptors,135,1,263,7
+"Wed, Dec 13, 2023",Memphis Grizzlies,104,Houston Rockets,117,1,221,13
+"Wed, Dec 13, 2023",Indiana Pacers,126,Milwaukee Bucks,140,1,266,14
+"Wed, Dec 13, 2023",Los Angeles Lakers,122,San Antonio Spurs,119,0,241,-3
+"Wed, Dec 13, 2023",Brooklyn Nets,116,Phoenix Suns,112,0,228,-4
+"Wed, Dec 13, 2023",New York Knicks,113,Utah Jazz,117,1,230,4
+"Thu, Dec 14, 2023",Cleveland Cavaliers,107,Boston Celtics,116,1,223,9
+"Thu, Dec 14, 2023",Chicago Bulls,124,Miami Heat,116,0,240,-8
+"Thu, Dec 14, 2023",Minnesota Timberwolves,119,Dallas Mavericks,101,0,220,-18
+"Thu, Dec 14, 2023",Brooklyn Nets,101,Denver Nuggets,124,1,225,23
+"Thu, Dec 14, 2023",Utah Jazz,122,Portland Trail Blazers,114,0,236,-8
+"Thu, Dec 14, 2023",Oklahoma City Thunder,123,Sacramento Kings,128,1,251,5
+"Thu, Dec 14, 2023",Golden State Warriors,113,Los Angeles Clippers,121,1,234,8
+"Fri, Dec 15, 2023",New Orleans Pelicans,112,Charlotte Hornets,107,0,219,-5
+"Fri, Dec 15, 2023",Detroit Pistons,92,Philadelphia 76ers,124,1,216,32
+"Fri, Dec 15, 2023",Indiana Pacers,123,Washington Wizards,137,1,260,14
+"Fri, Dec 15, 2023",Orlando Magic,111,Boston Celtics,128,1,239,17
+"Fri, Dec 15, 2023",Los Angeles Lakers,115,San Antonio Spurs,129,1,244,14
+"Fri, Dec 15, 2023",Atlanta Hawks,125,Toronto Raptors,104,0,229,-21
+"Fri, Dec 15, 2023",Houston Rockets,103,Memphis Grizzlies,96,0,199,-7
+"Fri, Dec 15, 2023",New York Knicks,139,Phoenix Suns,122,0,261,-17
+"Sat, Dec 16, 2023",Detroit Pistons,114,Milwaukee Bucks,146,1,260,32
+"Sat, Dec 16, 2023",Philadelphia 76ers,135,Charlotte Hornets,82,0,217,-53
+"Sat, Dec 16, 2023",Atlanta Hawks,119,Cleveland Cavaliers,127,1,246,8
+"Sat, Dec 16, 2023",Chicago Bulls,116,Miami Heat,118,1,234,2
+"Sat, Dec 16, 2023",Indiana Pacers,109,Minnesota Timberwolves,127,1,236,18
+"Sat, Dec 16, 2023",Brooklyn Nets,120,Golden State Warriors,124,1,244,4
+"Sat, Dec 16, 2023",Oklahoma City Thunder,118,Denver Nuggets,117,0,235,-1
+"Sat, Dec 16, 2023",Dallas Mavericks,131,Portland Trail Blazers,120,0,251,-11
+"Sat, Dec 16, 2023",Utah Jazz,104,Sacramento Kings,125,1,229,21
+"Sat, Dec 16, 2023",New York Knicks,122,Los Angeles Clippers,144,1,266,22
+"Sun, Dec 17, 2023",Orlando Magic,97,Boston Celtics,114,1,211,17
+"Sun, Dec 17, 2023",New Orleans Pelicans,146,San Antonio Spurs,110,0,256,-36
+"Sun, Dec 17, 2023",Houston Rockets,119,Milwaukee Bucks,128,1,247,9
+"Sun, Dec 17, 2023",Washington Wizards,108,Phoenix Suns,112,1,220,4
+"Sun, Dec 17, 2023",Golden State Warriors,118,Portland Trail Blazers,114,0,232,-4
+"Mon, Dec 18, 2023",Houston Rockets,130,Cleveland Cavaliers,135,1,265,5
+"Mon, Dec 18, 2023",Los Angeles Clippers,151,Indiana Pacers,127,0,278,-24
+"Mon, Dec 18, 2023",Chicago Bulls,108,Philadelphia 76ers,104,0,212,-4
+"Mon, Dec 18, 2023",Detroit Pistons,124,Atlanta Hawks,130,1,254,6
+"Mon, Dec 18, 2023",Minnesota Timberwolves,112,Miami Heat,108,0,220,-4
+"Mon, Dec 18, 2023",Charlotte Hornets,99,Toronto Raptors,114,1,213,15
+"Mon, Dec 18, 2023",Memphis Grizzlies,97,Oklahoma City Thunder,116,1,213,19
+"Mon, Dec 18, 2023",Dallas Mavericks,104,Denver Nuggets,130,1,234,26
+"Mon, Dec 18, 2023",Brooklyn Nets,108,Utah Jazz,125,1,233,17
+"Mon, Dec 18, 2023",Washington Wizards,131,Sacramento Kings,143,1,274,12
+"Mon, Dec 18, 2023",New York Knicks,114,Los Angeles Lakers,109,0,223,-5
+"Tue, Dec 19, 2023",Memphis Grizzlies,115,New Orleans Pelicans,113,0,228,-2
+"Tue, Dec 19, 2023",San Antonio Spurs,119,Milwaukee Bucks,132,1,251,13
+"Tue, Dec 19, 2023",Boston Celtics,126,Golden State Warriors,132,1,258,6
+"Tue, Dec 19, 2023",Phoenix Suns,104,Portland Trail Blazers,109,1,213,5
+"Wed, Dec 20, 2023",Utah Jazz,116,Cleveland Cavaliers,124,1,240,8
+"Wed, Dec 20, 2023",Charlotte Hornets,113,Indiana Pacers,144,1,257,31
+"Wed, Dec 20, 2023",Miami Heat,115,Orlando Magic,106,0,221,-9
+"Wed, Dec 20, 2023",Minnesota Timberwolves,113,Philadelphia 76ers,127,1,240,14
+"Wed, Dec 20, 2023",New York Knicks,121,Brooklyn Nets,102,0,223,-19
+"Wed, Dec 20, 2023",Denver Nuggets,113,Toronto Raptors,104,0,217,-9
+"Wed, Dec 20, 2023",Los Angeles Lakers,108,Chicago Bulls,124,1,232,16
+"Wed, Dec 20, 2023",Atlanta Hawks,134,Houston Rockets,127,0,261,-7
+"Wed, Dec 20, 2023",Los Angeles Clippers,120,Dallas Mavericks,111,0,231,-9
+"Wed, Dec 20, 2023",Boston Celtics,144,Sacramento Kings,119,0,263,-25
+"Thu, Dec 21, 2023",Utah Jazz,119,Detroit Pistons,111,0,230,-8
+"Thu, Dec 21, 2023",New Orleans Pelicans,123,Cleveland Cavaliers,104,0,227,-19
+"Thu, Dec 21, 2023",San Antonio Spurs,95,Chicago Bulls,114,1,209,19
+"Thu, Dec 21, 2023",Indiana Pacers,103,Memphis Grizzlies,116,1,219,13
+"Thu, Dec 21, 2023",Orlando Magic,114,Milwaukee Bucks,118,1,232,4
+"Thu, Dec 21, 2023",Los Angeles Clippers,115,Oklahoma City Thunder,134,1,249,19
+"Thu, Dec 21, 2023",Los Angeles Lakers,111,Minnesota Timberwolves,118,1,229,7
+"Thu, Dec 21, 2023",Washington Wizards,118,Portland Trail Blazers,117,0,235,-1
+"Fri, Dec 22, 2023",Toronto Raptors,111,Philadelphia 76ers,121,1,232,10
+"Fri, Dec 22, 2023",Denver Nuggets,122,Brooklyn Nets,117,0,239,-5
+"Fri, Dec 22, 2023",Dallas Mavericks,96,Houston Rockets,122,1,218,26
+"Fri, Dec 22, 2023",Atlanta Hawks,113,Miami Heat,122,1,235,9
+"Fri, Dec 22, 2023",Washington Wizards,118,Golden State Warriors,129,1,247,11
+"Fri, Dec 22, 2023",Phoenix Suns,105,Sacramento Kings,120,1,225,15
+"Sat, Dec 23, 2023",Milwaukee Bucks,130,New York Knicks,111,0,241,-19
+"Sat, Dec 23, 2023",Boston Celtics,145,Los Angeles Clippers,108,0,253,-37
+"Sat, Dec 23, 2023",Denver Nuggets,102,Charlotte Hornets,95,0,197,-7
+"Sat, Dec 23, 2023",Orlando Magic,117,Indiana Pacers,110,0,227,-7
+"Sat, Dec 23, 2023",Houston Rockets,106,New Orleans Pelicans,104,0,210,-2
+"Sat, Dec 23, 2023",Memphis Grizzlies,125,Atlanta Hawks,119,0,244,-6
+"Sat, Dec 23, 2023",Detroit Pistons,115,Brooklyn Nets,126,1,241,11
+"Sat, Dec 23, 2023",Utah Jazz,126,Toronto Raptors,119,0,245,-7
+"Sat, Dec 23, 2023",Cleveland Cavaliers,109,Chicago Bulls,95,0,204,-14
+"Sat, Dec 23, 2023",Los Angeles Lakers,129,Oklahoma City Thunder,120,0,249,-9
+"Sat, Dec 23, 2023",San Antonio Spurs,119,Dallas Mavericks,144,1,263,25
+"Sat, Dec 23, 2023",Portland Trail Blazers,106,Golden State Warriors,126,1,232,20
+"Sat, Dec 23, 2023",Minnesota Timberwolves,110,Sacramento Kings,98,0,208,-12
+"Mon, Dec 25, 2023",Milwaukee Bucks,122,New York Knicks,129,1,251,7
+"Mon, Dec 25, 2023",Golden State Warriors,114,Denver Nuggets,120,1,234,6
+"Mon, Dec 25, 2023",Boston Celtics,126,Los Angeles Lakers,115,0,241,-11
+"Mon, Dec 25, 2023",Philadelphia 76ers,113,Miami Heat,119,1,232,6
+"Mon, Dec 25, 2023",Dallas Mavericks,128,Phoenix Suns,114,0,242,-14
+"Tue, Dec 26, 2023",Brooklyn Nets,118,Detroit Pistons,112,0,230,-6
+"Tue, Dec 26, 2023",Orlando Magic,127,Washington Wizards,119,0,246,-8
+"Tue, Dec 26, 2023",Atlanta Hawks,113,Chicago Bulls,118,1,231,5
+"Tue, Dec 26, 2023",Indiana Pacers,123,Houston Rockets,117,0,240,-6
+"Tue, Dec 26, 2023",Memphis Grizzlies,116,New Orleans Pelicans,115,0,231,-1
+"Tue, Dec 26, 2023",Minnesota Timberwolves,106,Oklahoma City Thunder,129,1,235,23
+"Tue, Dec 26, 2023",Utah Jazz,130,San Antonio Spurs,118,0,248,-12
+"Tue, Dec 26, 2023",Sacramento Kings,113,Portland Trail Blazers,130,1,243,17
+"Tue, Dec 26, 2023",Charlotte Hornets,104,Los Angeles Clippers,113,1,217,9
+"Wed, Dec 27, 2023",Philadelphia 76ers,112,Orlando Magic,92,0,204,-20
+"Wed, Dec 27, 2023",Toronto Raptors,132,Washington Wizards,102,0,234,-30
+"Wed, Dec 27, 2023",Milwaukee Bucks,144,Brooklyn Nets,122,0,266,-22
+"Wed, Dec 27, 2023",Phoenix Suns,129,Houston Rockets,113,0,242,-16
+"Wed, Dec 27, 2023",New York Knicks,120,Oklahoma City Thunder,129,1,249,9
+"Wed, Dec 27, 2023",Cleveland Cavaliers,113,Dallas Mavericks,110,0,223,-3
+"Thu, Dec 28, 2023",Detroit Pistons,122,Boston Celtics,128,1,250,6
+"Thu, Dec 28, 2023",Indiana Pacers,120,Chicago Bulls,104,0,224,-16
+"Thu, Dec 28, 2023",Dallas Mavericks,110,Minnesota Timberwolves,118,1,228,8
+"Thu, Dec 28, 2023",Utah Jazz,105,New Orleans Pelicans,112,1,217,7
+"Thu, Dec 28, 2023",Memphis Grizzlies,105,Denver Nuggets,142,1,247,37
+"Thu, Dec 28, 2023",Miami Heat,114,Golden State Warriors,102,0,216,-12
+"Thu, Dec 28, 2023",San Antonio Spurs,118,Portland Trail Blazers,105,0,223,-13
+"Thu, Dec 28, 2023",Charlotte Hornets,112,Los Angeles Lakers,133,1,245,21
+"Fri, Dec 29, 2023",New York Knicks,108,Orlando Magic,117,1,225,9
+"Fri, Dec 29, 2023",Brooklyn Nets,104,Washington Wizards,110,1,214,6
+"Fri, Dec 29, 2023",Sacramento Kings,117,Atlanta Hawks,110,0,227,-7
+"Fri, Dec 29, 2023",Toronto Raptors,118,Boston Celtics,120,1,238,2
+"Fri, Dec 29, 2023",Milwaukee Bucks,119,Cleveland Cavaliers,111,0,230,-8
+"Fri, Dec 29, 2023",Philadelphia 76ers,131,Houston Rockets,127,0,258,-4
+"Fri, Dec 29, 2023",Oklahoma City Thunder,119,Denver Nuggets,93,0,212,-26
+"Fri, Dec 29, 2023",Charlotte Hornets,119,Phoenix Suns,133,1,252,14
+"Fri, Dec 29, 2023",San Antonio Spurs,128,Portland Trail Blazers,134,1,262,6
+"Fri, Dec 29, 2023",Memphis Grizzlies,106,Los Angeles Clippers,117,1,223,11
+"Sat, Dec 30, 2023",Miami Heat,109,Utah Jazz,117,1,226,8
+"Sat, Dec 30, 2023",Toronto Raptors,127,Detroit Pistons,129,1,256,2
+"Sat, Dec 30, 2023",New York Knicks,126,Indiana Pacers,140,1,266,14
+"Sat, Dec 30, 2023",Philadelphia 76ers,92,Chicago Bulls,105,1,197,13
+"Sat, Dec 30, 2023",Los Angeles Lakers,106,Minnesota Timberwolves,108,1,214,2
+"Sat, Dec 30, 2023",Dallas Mavericks,132,Golden State Warriors,122,0,254,-10
+"Sun, Dec 31, 2023",Atlanta Hawks,130,Washington Wizards,126,0,256,-4
+"Sun, Dec 31, 2023",Los Angeles Lakers,109,New Orleans Pelicans,129,1,238,20
+"Sun, Dec 31, 2023",Brooklyn Nets,108,Oklahoma City Thunder,124,1,232,16
+"Sun, Dec 31, 2023",Boston Celtics,134,San Antonio Spurs,101,0,235,-33
+"Sun, Dec 31, 2023",Sacramento Kings,123,Memphis Grizzlies,92,0,215,-31
+"Sun, Dec 31, 2023",Orlando Magic,107,Phoenix Suns,112,1,219,5
+"Mon, Jan 1, 2024",Minnesota Timberwolves,106,New York Knicks,112,1,218,6
+"Mon, Jan 1, 2024",Cleveland Cavaliers,121,Toronto Raptors,124,1,245,3
+"Mon, Jan 1, 2024",Detroit Pistons,113,Houston Rockets,136,1,249,23
+"Mon, Jan 1, 2024",Indiana Pacers,122,Milwaukee Bucks,113,0,235,-9
+"Mon, Jan 1, 2024",Charlotte Hornets,93,Denver Nuggets,111,1,204,18
+"Mon, Jan 1, 2024",Portland Trail Blazers,88,Phoenix Suns,109,1,197,21
+"Mon, Jan 1, 2024",Dallas Mavericks,90,Utah Jazz,127,1,217,37
+"Mon, Jan 1, 2024",Miami Heat,104,Los Angeles Clippers,121,1,225,17
+"Tue, Jan 2, 2024",Chicago Bulls,97,Philadelphia 76ers,110,1,207,13
+"Tue, Jan 2, 2024",San Antonio Spurs,98,Memphis Grizzlies,106,1,204,8
+"Tue, Jan 2, 2024",Brooklyn Nets,85,New Orleans Pelicans,112,1,197,27
+"Tue, Jan 2, 2024",Boston Celtics,123,Oklahoma City Thunder,127,1,250,4
+"Tue, Jan 2, 2024",Orlando Magic,115,Golden State Warriors,121,1,236,6
+"Tue, Jan 2, 2024",Charlotte Hornets,111,Sacramento Kings,104,0,215,-7
+"Wed, Jan 3, 2024",Washington Wizards,101,Cleveland Cavaliers,140,1,241,39
+"Wed, Jan 3, 2024",Milwaukee Bucks,130,Indiana Pacers,142,1,272,12
+"Wed, Jan 3, 2024",Oklahoma City Thunder,138,Atlanta Hawks,141,1,279,3
+"Wed, Jan 3, 2024",Brooklyn Nets,101,Houston Rockets,112,1,213,11
+"Wed, Jan 3, 2024",Toronto Raptors,116,Memphis Grizzlies,111,0,227,-5
+"Wed, Jan 3, 2024",New Orleans Pelicans,117,Minnesota Timberwolves,106,0,223,-11
+"Wed, Jan 3, 2024",Portland Trail Blazers,97,Dallas Mavericks,126,1,223,29
+"Wed, Jan 3, 2024",Chicago Bulls,100,New York Knicks,116,1,216,16
+"Wed, Jan 3, 2024",Los Angeles Clippers,131,Phoenix Suns,122,0,253,-9
+"Wed, Jan 3, 2024",Detroit Pistons,148,Utah Jazz,154,1,302,6
+"Wed, Jan 3, 2024",Miami Heat,110,Los Angeles Lakers,96,0,206,-14
+"Wed, Jan 3, 2024",Orlando Magic,135,Sacramento Kings,138,1,273,3
+"Thu, Jan 4, 2024",Milwaukee Bucks,125,San Antonio Spurs,121,0,246,-4
+"Thu, Jan 4, 2024",Denver Nuggets,130,Golden State Warriors,127,0,257,-3
+"Fri, Jan 5, 2024",Utah Jazz,97,Boston Celtics,126,1,223,29
+"Fri, Jan 5, 2024",Atlanta Hawks,116,Indiana Pacers,150,1,266,34
+"Fri, Jan 5, 2024",Oklahoma City Thunder,115,Brooklyn Nets,124,1,239,9
+"Fri, Jan 5, 2024",Washington Wizards,90,Cleveland Cavaliers,114,1,204,24
+"Fri, Jan 5, 2024",New York Knicks,128,Philadelphia 76ers,92,0,220,-36
+"Fri, Jan 5, 2024",Charlotte Hornets,91,Chicago Bulls,104,1,195,13
+"Fri, Jan 5, 2024",Minnesota Timberwolves,122,Houston Rockets,95,0,217,-27
+"Fri, Jan 5, 2024",Los Angeles Clippers,111,New Orleans Pelicans,95,0,206,-16
+"Fri, Jan 5, 2024",Portland Trail Blazers,103,Dallas Mavericks,139,1,242,36
+"Fri, Jan 5, 2024",Orlando Magic,122,Denver Nuggets,120,0,242,-2
+"Fri, Jan 5, 2024",Miami Heat,97,Phoenix Suns,113,1,210,16
+"Fri, Jan 5, 2024",Detroit Pistons,109,Golden State Warriors,113,1,222,4
+"Fri, Jan 5, 2024",Memphis Grizzlies,127,Los Angeles Lakers,113,0,240,-14
+"Fri, Jan 5, 2024",Toronto Raptors,130,Sacramento Kings,135,1,265,5
+"Sat, Jan 6, 2024",Boston Celtics,118,Indiana Pacers,101,0,219,-17
+"Sat, Jan 6, 2024",New York Knicks,121,Washington Wizards,105,0,226,-16
+"Sat, Jan 6, 2024",Utah Jazz,120,Philadelphia 76ers,109,0,229,-11
+"Sat, Jan 6, 2024",Milwaukee Bucks,108,Houston Rockets,112,1,220,4
+"Sun, Jan 7, 2024",San Antonio Spurs,115,Cleveland Cavaliers,117,1,232,2
+"Sun, Jan 7, 2024",Portland Trail Blazers,134,Brooklyn Nets,127,0,261,-7
+"Sun, Jan 7, 2024",Atlanta Hawks,110,Orlando Magic,117,1,227,7
+"Sun, Jan 7, 2024",New Orleans Pelicans,133,Sacramento Kings,100,0,233,-33
+"Sun, Jan 7, 2024",Minnesota Timberwolves,108,Dallas Mavericks,115,1,223,7
+"Sun, Jan 7, 2024",Detroit Pistons,114,Denver Nuggets,131,1,245,17
+"Sun, Jan 7, 2024",Memphis Grizzlies,121,Phoenix Suns,115,0,236,-6
+"Sun, Jan 7, 2024",Toronto Raptors,133,Golden State Warriors,118,0,251,-15
+"Sun, Jan 7, 2024",Los Angeles Clippers,103,Los Angeles Lakers,106,1,209,3
+"Mon, Jan 8, 2024",Chicago Bulls,119,Charlotte Hornets,112,0,231,-7
+"Mon, Jan 8, 2024",Boston Celtics,131,Indiana Pacers,133,1,264,2
+"Mon, Jan 8, 2024",Oklahoma City Thunder,136,Washington Wizards,128,0,264,-8
+"Mon, Jan 8, 2024",Houston Rockets,113,Miami Heat,120,1,233,7
+"Mon, Jan 8, 2024",Utah Jazz,132,Milwaukee Bucks,116,0,248,-16
+"Mon, Jan 8, 2024",Phoenix Suns,111,Los Angeles Clippers,138,1,249,27
+"Tue, Jan 9, 2024",Sacramento Kings,131,Detroit Pistons,110,0,241,-21
+"Tue, Jan 9, 2024",Minnesota Timberwolves,113,Orlando Magic,92,0,205,-21
+"Tue, Jan 9, 2024",Portland Trail Blazers,84,New York Knicks,112,1,196,28
+"Tue, Jan 9, 2024",Memphis Grizzlies,120,Dallas Mavericks,103,0,223,-17
+"Tue, Jan 9, 2024",Toronto Raptors,131,Los Angeles Lakers,132,1,263,1
+"Wed, Jan 10, 2024",Minnesota Timberwolves,120,Boston Celtics,127,1,247,7
+"Wed, Jan 10, 2024",Sacramento Kings,123,Charlotte Hornets,98,0,221,-25
+"Wed, Jan 10, 2024",San Antonio Spurs,130,Detroit Pistons,108,0,238,-22
+"Wed, Jan 10, 2024",Washington Wizards,104,Indiana Pacers,112,1,216,8
+"Wed, Jan 10, 2024",Philadelphia 76ers,132,Atlanta Hawks,139,1,271,7
+"Wed, Jan 10, 2024",Oklahoma City Thunder,128,Miami Heat,120,0,248,-8
+"Wed, Jan 10, 2024",Houston Rockets,119,Chicago Bulls,124,1,243,5
+"Wed, Jan 10, 2024",New Orleans Pelicans,141,Golden State Warriors,105,0,246,-36
+"Wed, Jan 10, 2024",Denver Nuggets,111,Utah Jazz,124,1,235,13
+"Wed, Jan 10, 2024",Toronto Raptors,120,Los Angeles Clippers,126,1,246,6
+"Thu, Jan 11, 2024",Brooklyn Nets,102,Cleveland Cavaliers,111,1,213,9
+"Thu, Jan 11, 2024",Boston Celtics,102,Milwaukee Bucks,135,1,237,33
+"Thu, Jan 11, 2024",Portland Trail Blazers,77,Oklahoma City Thunder,139,1,216,62
+"Thu, Jan 11, 2024",New York Knicks,124,Dallas Mavericks,128,1,252,4
+"Thu, Jan 11, 2024",Phoenix Suns,127,Los Angeles Lakers,109,0,236,-18
+"Fri, Jan 12, 2024",Indiana Pacers,126,Atlanta Hawks,108,0,234,-18
+"Fri, Jan 12, 2024",Houston Rockets,112,Detroit Pistons,110,0,222,-2
+"Fri, Jan 12, 2024",Sacramento Kings,93,Philadelphia 76ers,112,1,205,19
+"Fri, Jan 12, 2024",Golden State Warriors,140,Chicago Bulls,131,0,271,-9
+"Fri, Jan 12, 2024",Los Angeles Clippers,128,Memphis Grizzlies,119,0,247,-9
+"Fri, Jan 12, 2024",Orlando Magic,96,Miami Heat,99,1,195,3
+"Fri, Jan 12, 2024",Portland Trail Blazers,93,Minnesota Timberwolves,116,1,209,23
+"Fri, Jan 12, 2024",Charlotte Hornets,99,San Antonio Spurs,135,1,234,36
+"Fri, Jan 12, 2024",Toronto Raptors,113,Utah Jazz,145,1,258,32
+"Fri, Jan 12, 2024",New Orleans Pelicans,113,Denver Nuggets,125,1,238,12
+"Sat, Jan 13, 2024",Houston Rockets,113,Boston Celtics,145,1,258,32
+"Sat, Jan 13, 2024",Washington Wizards,127,Atlanta Hawks,99,0,226,-28
+"Sat, Jan 13, 2024",New York Knicks,106,Memphis Grizzlies,94,0,200,-12
+"Sat, Jan 13, 2024",Golden State Warriors,118,Milwaukee Bucks,129,1,247,11
+"Sat, Jan 13, 2024",Orlando Magic,100,Oklahoma City Thunder,112,1,212,12
+"Sat, Jan 13, 2024",New Orleans Pelicans,118,Dallas Mavericks,108,0,226,-10
+"Sat, Jan 13, 2024",Chicago Bulls,122,San Antonio Spurs,116,0,238,-6
+"Sat, Jan 13, 2024",Los Angeles Lakers,125,Utah Jazz,132,1,257,7
+"Sun, Jan 14, 2024",Indiana Pacers,109,Denver Nuggets,117,1,226,8
+"Sun, Jan 14, 2024",Charlotte Hornets,87,Miami Heat,104,1,191,17
+"Sun, Jan 14, 2024",Sacramento Kings,142,Milwaukee Bucks,143,1,285,1
+"Sun, Jan 14, 2024",Los Angeles Clippers,105,Minnesota Timberwolves,109,1,214,4
+"Sun, Jan 14, 2024",Phoenix Suns,127,Portland Trail Blazers,116,0,243,-11
+"Mon, Jan 15, 2024",Houston Rockets,115,Philadelphia 76ers,124,1,239,9
+"Mon, Jan 15, 2024",New Orleans Pelicans,120,Dallas Mavericks,125,1,245,5
+"Mon, Jan 15, 2024",Orlando Magic,98,New York Knicks,94,0,192,-4
+"Mon, Jan 15, 2024",Detroit Pistons,129,Washington Wizards,117,0,246,-12
+"Mon, Jan 15, 2024",San Antonio Spurs,99,Atlanta Hawks,109,1,208,10
+"Mon, Jan 15, 2024",Golden State Warriors,107,Memphis Grizzlies,116,1,223,9
+"Mon, Jan 15, 2024",Chicago Bulls,91,Cleveland Cavaliers,109,1,200,18
+"Mon, Jan 15, 2024",Miami Heat,96,Brooklyn Nets,95,0,191,-1
+"Mon, Jan 15, 2024",Boston Celtics,105,Toronto Raptors,96,0,201,-9
+"Mon, Jan 15, 2024",Indiana Pacers,105,Utah Jazz,132,1,237,27
+"Mon, Jan 15, 2024",Oklahoma City Thunder,105,Los Angeles Lakers,112,1,217,7
+"Tue, Jan 16, 2024",Denver Nuggets,121,Philadelphia 76ers,126,1,247,5
+"Tue, Jan 16, 2024",Sacramento Kings,117,Phoenix Suns,119,1,236,2
+"Tue, Jan 16, 2024",Oklahoma City Thunder,117,Los Angeles Clippers,128,1,245,11
+"Wed, Jan 17, 2024",Minnesota Timberwolves,124,Detroit Pistons,117,0,241,-7
+"Wed, Jan 17, 2024",Orlando Magic,104,Atlanta Hawks,106,1,210,2
+"Wed, Jan 17, 2024",San Antonio Spurs,98,Boston Celtics,117,1,215,19
+"Wed, Jan 17, 2024",Milwaukee Bucks,95,Cleveland Cavaliers,135,1,230,40
+"Wed, Jan 17, 2024",Houston Rockets,94,New York Knicks,109,1,203,15
+"Wed, Jan 17, 2024",Miami Heat,97,Toronto Raptors,121,1,218,24
+"Wed, Jan 17, 2024",Charlotte Hornets,112,New Orleans Pelicans,132,1,244,20
+"Wed, Jan 17, 2024",Dallas Mavericks,110,Los Angeles Lakers,127,1,237,17
+"Wed, Jan 17, 2024",Brooklyn Nets,103,Portland Trail Blazers,105,1,208,2
+"Thu, Jan 18, 2024",Washington Wizards,109,New York Knicks,113,1,222,4
+"Thu, Jan 18, 2024",Chicago Bulls,116,Toronto Raptors,110,0,226,-6
+"Thu, Jan 18, 2024",Oklahoma City Thunder,134,Utah Jazz,129,0,263,-5
+"Thu, Jan 18, 2024",Memphis Grizzlies,103,Minnesota Timberwolves,118,1,221,15
+"Thu, Jan 18, 2024",Indiana Pacers,126,Sacramento Kings,121,0,247,-5
+"Fri, Jan 19, 2024",San Antonio Spurs,120,Charlotte Hornets,124,1,244,4
+"Fri, Jan 19, 2024",Philadelphia 76ers,124,Orlando Magic,109,0,233,-15
+"Fri, Jan 19, 2024",Denver Nuggets,102,Boston Celtics,100,0,202,-2
+"Fri, Jan 19, 2024",Atlanta Hawks,109,Miami Heat,108,0,217,-1
+"Fri, Jan 19, 2024",Phoenix Suns,123,New Orleans Pelicans,109,0,232,-14
+"Fri, Jan 19, 2024",Indiana Pacers,115,Portland Trail Blazers,118,1,233,3
+"Fri, Jan 19, 2024",Brooklyn Nets,130,Los Angeles Lakers,112,0,242,-18
+"Sat, Jan 20, 2024",Milwaukee Bucks,141,Detroit Pistons,135,0,276,-6
+"Sat, Jan 20, 2024",Philadelphia 76ers,97,Charlotte Hornets,89,0,186,-8
+"Sat, Jan 20, 2024",San Antonio Spurs,131,Washington Wizards,127,0,258,-4
+"Sat, Jan 20, 2024",Cleveland Cavaliers,116,Atlanta Hawks,95,0,211,-21
+"Sat, Jan 20, 2024",Toronto Raptors,100,New York Knicks,126,1,226,26
+"Sat, Jan 20, 2024",Memphis Grizzlies,96,Chicago Bulls,125,1,221,29
+"Sat, Jan 20, 2024",Utah Jazz,126,Houston Rockets,127,1,253,1
+"Sat, Jan 20, 2024",Oklahoma City Thunder,102,Minnesota Timberwolves,97,0,199,-5
+"Sun, Jan 21, 2024",Brooklyn Nets,114,Los Angeles Clippers,125,1,239,11
+"Sun, Jan 21, 2024",Miami Heat,87,Orlando Magic,105,1,192,18
+"Sun, Jan 21, 2024",Denver Nuggets,113,Washington Wizards,104,0,217,-9
+"Sun, Jan 21, 2024",Boston Celtics,116,Houston Rockets,107,0,223,-9
+"Sun, Jan 21, 2024",Indiana Pacers,110,Phoenix Suns,117,1,227,7
+"Sun, Jan 21, 2024",Portland Trail Blazers,110,Los Angeles Lakers,134,1,244,24
+"Mon, Jan 22, 2024",Milwaukee Bucks,122,Detroit Pistons,113,0,235,-9
+"Mon, Jan 22, 2024",Cleveland Cavaliers,126,Orlando Magic,99,0,225,-27
+"Mon, Jan 22, 2024",San Antonio Spurs,123,Philadelphia 76ers,133,1,256,10
+"Mon, Jan 22, 2024",Memphis Grizzlies,108,Toronto Raptors,100,0,208,-8
+"Mon, Jan 22, 2024",Charlotte Hornets,128,Minnesota Timberwolves,125,0,253,-3
+"Mon, Jan 22, 2024",Boston Celtics,119,Dallas Mavericks,110,0,229,-9
+"Mon, Jan 22, 2024",Chicago Bulls,113,Phoenix Suns,115,1,228,2
+"Mon, Jan 22, 2024",Atlanta Hawks,107,Sacramento Kings,122,1,229,15
+"Tue, Jan 23, 2024",Denver Nuggets,114,Indiana Pacers,109,0,223,-5
+"Tue, Jan 23, 2024",New York Knicks,108,Brooklyn Nets,103,0,211,-5
+"Tue, Jan 23, 2024",Utah Jazz,124,New Orleans Pelicans,153,1,277,29
+"Tue, Jan 23, 2024",Portland Trail Blazers,109,Oklahoma City Thunder,111,1,220,2
+"Tue, Jan 23, 2024",Los Angeles Lakers,116,Los Angeles Clippers,127,1,243,11
+"Wed, Jan 24, 2024",Charlotte Hornets,106,Detroit Pistons,113,1,219,7
+"Wed, Jan 24, 2024",Minnesota Timberwolves,118,Washington Wizards,107,0,225,-11
+"Wed, Jan 24, 2024",Memphis Grizzlies,105,Miami Heat,96,0,201,-9
+"Wed, Jan 24, 2024",Portland Trail Blazers,137,Houston Rockets,131,0,268,-6
+"Wed, Jan 24, 2024",Cleveland Cavaliers,116,Milwaukee Bucks,126,1,242,10
+"Wed, Jan 24, 2024",Phoenix Suns,132,Dallas Mavericks,109,0,241,-23
+"Wed, Jan 24, 2024",Oklahoma City Thunder,140,San Antonio Spurs,114,0,254,-26
+"Wed, Jan 24, 2024",Atlanta Hawks,112,Golden State Warriors,134,1,246,22
+"Thu, Jan 25, 2024",Philadelphia 76ers,122,Indiana Pacers,134,1,256,12
+"Thu, Jan 25, 2024",Utah Jazz,123,Washington Wizards,108,0,231,-15
+"Thu, Jan 25, 2024",Minnesota Timberwolves,96,Brooklyn Nets,94,0,190,-2
+"Thu, Jan 25, 2024",Boston Celtics,143,Miami Heat,110,0,253,-33
+"Thu, Jan 25, 2024",Denver Nuggets,84,New York Knicks,122,1,206,38
+"Thu, Jan 25, 2024",Sacramento Kings,134,Golden State Warriors,133,0,267,-1
+"Thu, Jan 25, 2024",Chicago Bulls,132,Los Angeles Lakers,141,1,273,9
+"Fri, Jan 26, 2024",Dallas Mavericks,148,Atlanta Hawks,143,0,291,-5
+"Fri, Jan 26, 2024",Houston Rockets,138,Charlotte Hornets,104,0,242,-34
+"Fri, Jan 26, 2024",Phoenix Suns,131,Indiana Pacers,133,1,264,2
+"Fri, Jan 26, 2024",Los Angeles Clippers,127,Toronto Raptors,107,0,234,-20
+"Fri, Jan 26, 2024",Orlando Magic,106,Memphis Grizzlies,107,1,213,1
+"Fri, Jan 26, 2024",Cleveland Cavaliers,112,Milwaukee Bucks,100,0,212,-12
+"Fri, Jan 26, 2024",Oklahoma City Thunder,107,New Orleans Pelicans,83,0,190,-24
+"Fri, Jan 26, 2024",Portland Trail Blazers,100,San Antonio Spurs,116,1,216,16
+"Sat, Jan 27, 2024",Washington Wizards,118,Detroit Pistons,104,0,222,-14
+"Sat, Jan 27, 2024",Miami Heat,109,New York Knicks,125,1,234,16
+"Sat, Jan 27, 2024",Philadelphia 76ers,105,Denver Nuggets,111,1,216,6
+"Sat, Jan 27, 2024",Houston Rockets,104,Brooklyn Nets,106,1,210,2
+"Sat, Jan 27, 2024",Los Angeles Clippers,115,Boston Celtics,96,0,211,-19
+"Sat, Jan 27, 2024",Utah Jazz,134,Charlotte Hornets,122,0,256,-12
+"Sat, Jan 27, 2024",New Orleans Pelicans,117,Milwaukee Bucks,141,1,258,24
+"Sat, Jan 27, 2024",Los Angeles Lakers,145,Golden State Warriors,144,0,289,-1
+"Sat, Jan 27, 2024",Minnesota Timberwolves,112,San Antonio Spurs,113,1,225,1
+"Sat, Jan 27, 2024",Sacramento Kings,120,Dallas Mavericks,115,0,235,-5
+"Sun, Jan 28, 2024",Oklahoma City Thunder,104,Detroit Pistons,120,1,224,16
+"Sun, Jan 28, 2024",Memphis Grizzlies,110,Indiana Pacers,116,1,226,6
+"Sun, Jan 28, 2024",Toronto Raptors,125,Atlanta Hawks,126,1,251,1
+"Sun, Jan 28, 2024",Phoenix Suns,98,Orlando Magic,113,1,211,15
+"Sun, Jan 28, 2024",Chicago Bulls,104,Portland Trail Blazers,96,0,200,-8
+"Mon, Jan 29, 2024",New York Knicks,113,Charlotte Hornets,92,0,205,-21
+"Mon, Jan 29, 2024",Los Angeles Clippers,108,Cleveland Cavaliers,118,1,226,10
+"Mon, Jan 29, 2024",New Orleans Pelicans,112,Boston Celtics,118,1,230,6
+"Mon, Jan 29, 2024",Utah Jazz,114,Brooklyn Nets,147,1,261,33
+"Mon, Jan 29, 2024",Phoenix Suns,118,Miami Heat,105,0,223,-13
+"Mon, Jan 29, 2024",Los Angeles Lakers,119,Houston Rockets,135,1,254,16
+"Mon, Jan 29, 2024",Sacramento Kings,103,Memphis Grizzlies,94,0,197,-9
+"Mon, Jan 29, 2024",Minnesota Timberwolves,107,Oklahoma City Thunder,101,0,208,-6
+"Mon, Jan 29, 2024",Washington Wizards,118,San Antonio Spurs,113,0,231,-5
+"Mon, Jan 29, 2024",Orlando Magic,129,Dallas Mavericks,131,1,260,2
+"Mon, Jan 29, 2024",Milwaukee Bucks,107,Denver Nuggets,113,1,220,6
+"Mon, Jan 29, 2024",Philadelphia 76ers,104,Portland Trail Blazers,130,1,234,26
+"Tue, Jan 30, 2024",Los Angeles Lakers,122,Atlanta Hawks,138,1,260,16
+"Tue, Jan 30, 2024",Indiana Pacers,124,Boston Celtics,129,1,253,5
+"Tue, Jan 30, 2024",Utah Jazz,103,New York Knicks,118,1,221,15
+"Tue, Jan 30, 2024",Toronto Raptors,118,Chicago Bulls,107,0,225,-11
+"Tue, Jan 30, 2024",Philadelphia 76ers,107,Golden State Warriors,119,1,226,12
+"Wed, Jan 31, 2024",Chicago Bulls,117,Charlotte Hornets,110,0,227,-7
+"Wed, Jan 31, 2024",Detroit Pistons,121,Cleveland Cavaliers,128,1,249,7
+"Wed, Jan 31, 2024",Los Angeles Clippers,125,Washington Wizards,109,0,234,-16
+"Wed, Jan 31, 2024",Sacramento Kings,106,Miami Heat,115,1,221,9
+"Wed, Jan 31, 2024",New Orleans Pelicans,110,Houston Rockets,99,0,209,-11
+"Wed, Jan 31, 2024",Dallas Mavericks,87,Minnesota Timberwolves,121,1,208,34
+"Wed, Jan 31, 2024",Denver Nuggets,100,Oklahoma City Thunder,105,1,205,5
+"Wed, Jan 31, 2024",Orlando Magic,108,San Antonio Spurs,98,0,206,-10
+"Wed, Jan 31, 2024",Phoenix Suns,136,Brooklyn Nets,120,0,256,-16
+"Wed, Jan 31, 2024",Milwaukee Bucks,116,Portland Trail Blazers,119,1,235,3
+"Thu, Feb 1, 2024",Los Angeles Lakers,114,Boston Celtics,105,0,219,-9
+"Thu, Feb 1, 2024",Indiana Pacers,105,New York Knicks,109,1,214,4
+"Thu, Feb 1, 2024",Cleveland Cavaliers,108,Memphis Grizzlies,101,0,209,-7
+"Thu, Feb 1, 2024",Philadelphia 76ers,127,Utah Jazz,124,0,251,-3
+"Fri, Feb 2, 2024",Los Angeles Clippers,136,Detroit Pistons,125,0,261,-11
+"Fri, Feb 2, 2024",Miami Heat,110,Washington Wizards,102,0,212,-8
+"Fri, Feb 2, 2024",Phoenix Suns,120,Atlanta Hawks,129,1,249,9
+"Fri, Feb 2, 2024",Sacramento Kings,133,Indiana Pacers,122,0,255,-11
+"Fri, Feb 2, 2024",Toronto Raptors,106,Houston Rockets,135,1,241,29
+"Fri, Feb 2, 2024",Golden State Warriors,121,Memphis Grizzlies,101,0,222,-20
+"Fri, Feb 2, 2024",Orlando Magic,108,Minnesota Timberwolves,106,0,214,-2
+"Fri, Feb 2, 2024",Charlotte Hornets,106,Oklahoma City Thunder,126,1,232,20
+"Fri, Feb 2, 2024",New Orleans Pelicans,114,San Antonio Spurs,113,0,227,-1
+"Fri, Feb 2, 2024",Portland Trail Blazers,108,Denver Nuggets,120,1,228,12
+"Sat, Feb 3, 2024",Brooklyn Nets,136,Philadelphia 76ers,121,0,257,-15
+"Sat, Feb 3, 2024",Golden State Warriors,134,Atlanta Hawks,141,1,275,7
+"Sat, Feb 3, 2024",Sacramento Kings,123,Chicago Bulls,115,0,238,-8
+"Sat, Feb 3, 2024",Milwaukee Bucks,129,Dallas Mavericks,117,0,246,-12
+"Sat, Feb 3, 2024",Los Angeles Lakers,113,New York Knicks,105,0,218,-8
+"Sat, Feb 3, 2024",Cleveland Cavaliers,117,San Antonio Spurs,101,0,218,-16
+"Sun, Feb 4, 2024",Orlando Magic,111,Detroit Pistons,99,0,210,-12
+"Sun, Feb 4, 2024",Phoenix Suns,140,Washington Wizards,112,0,252,-28
+"Sun, Feb 4, 2024",Memphis Grizzlies,91,Boston Celtics,131,1,222,40
+"Sun, Feb 4, 2024",Indiana Pacers,115,Charlotte Hornets,99,0,214,-16
+"Sun, Feb 4, 2024",Los Angeles Clippers,103,Miami Heat,95,0,198,-8
+"Sun, Feb 4, 2024",Houston Rockets,90,Minnesota Timberwolves,111,1,201,21
+"Sun, Feb 4, 2024",Toronto Raptors,127,Oklahoma City Thunder,135,1,262,8
+"Sun, Feb 4, 2024",Milwaukee Bucks,108,Utah Jazz,123,1,231,15
+"Sun, Feb 4, 2024",Portland Trail Blazers,103,Denver Nuggets,112,1,215,9
+"Mon, Feb 5, 2024",Los Angeles Lakers,124,Charlotte Hornets,118,0,242,-6
+"Mon, Feb 5, 2024",Sacramento Kings,110,Cleveland Cavaliers,136,1,246,26
+"Mon, Feb 5, 2024",Dallas Mavericks,118,Philadelphia 76ers,102,0,220,-16
+"Mon, Feb 5, 2024",Los Angeles Clippers,149,Atlanta Hawks,144,0,293,-5
+"Mon, Feb 5, 2024",Golden State Warriors,109,Brooklyn Nets,98,0,207,-11
+"Mon, Feb 5, 2024",Toronto Raptors,100,New Orleans Pelicans,138,1,238,38
+"Tue, Feb 6, 2024",Houston Rockets,129,Indiana Pacers,132,1,261,3
+"Tue, Feb 6, 2024",Dallas Mavericks,119,Brooklyn Nets,107,0,226,-12
+"Tue, Feb 6, 2024",Orlando Magic,95,Miami Heat,121,1,216,26
+"Tue, Feb 6, 2024",Memphis Grizzlies,113,New York Knicks,123,1,236,10
+"Tue, Feb 6, 2024",Minnesota Timberwolves,123,Chicago Bulls,129,1,252,6
+"Tue, Feb 6, 2024",Oklahoma City Thunder,117,Utah Jazz,124,1,241,7
+"Tue, Feb 6, 2024",Milwaukee Bucks,106,Phoenix Suns,114,1,220,8
+"Wed, Feb 7, 2024",Toronto Raptors,123,Charlotte Hornets,117,0,240,-6
+"Wed, Feb 7, 2024",Cleveland Cavaliers,114,Washington Wizards,106,0,220,-8
+"Wed, Feb 7, 2024",Atlanta Hawks,117,Boston Celtics,125,1,242,8
+"Wed, Feb 7, 2024",San Antonio Spurs,104,Miami Heat,116,1,220,12
+"Wed, Feb 7, 2024",Golden State Warriors,127,Philadelphia 76ers,104,0,231,-23
+"Wed, Feb 7, 2024",New Orleans Pelicans,117,Los Angeles Clippers,106,0,223,-11
+"Wed, Feb 7, 2024",Detroit Pistons,133,Sacramento Kings,120,0,253,-13
+"Thu, Feb 8, 2024",Golden State Warriors,131,Indiana Pacers,109,0,240,-22
+"Thu, Feb 8, 2024",San Antonio Spurs,111,Orlando Magic,127,1,238,16
+"Thu, Feb 8, 2024",Cleveland Cavaliers,118,Brooklyn Nets,95,0,213,-23
+"Thu, Feb 8, 2024",Dallas Mavericks,122,New York Knicks,108,0,230,-14
+"Thu, Feb 8, 2024",Chicago Bulls,118,Memphis Grizzlies,110,0,228,-8
+"Thu, Feb 8, 2024",Minnesota Timberwolves,129,Milwaukee Bucks,105,0,234,-24
+"Thu, Feb 8, 2024",Utah Jazz,115,Phoenix Suns,129,1,244,14
+"Thu, Feb 8, 2024",Denver Nuggets,114,Los Angeles Lakers,106,0,220,-8
+"Thu, Feb 8, 2024",Detroit Pistons,128,Portland Trail Blazers,122,0,250,-6
+"Fri, Feb 9, 2024",Atlanta Hawks,127,Philadelphia 76ers,121,0,248,-6
+"Fri, Feb 9, 2024",Washington Wizards,129,Boston Celtics,133,1,262,4
+"Fri, Feb 9, 2024",Houston Rockets,104,Toronto Raptors,107,1,211,3
+"Fri, Feb 9, 2024",Charlotte Hornets,84,Milwaukee Bucks,120,1,204,36
+"Fri, Feb 9, 2024",Denver Nuggets,106,Sacramento Kings,135,1,241,29
+"Fri, Feb 9, 2024",New Orleans Pelicans,122,Los Angeles Lakers,139,1,261,17
+"Sat, Feb 10, 2024",Oklahoma City Thunder,111,Dallas Mavericks,146,1,257,35
+"Sat, Feb 10, 2024",Detroit Pistons,106,Los Angeles Clippers,112,1,218,6
+"Sat, Feb 10, 2024",San Antonio Spurs,103,Brooklyn Nets,123,1,226,20
+"Sat, Feb 10, 2024",Memphis Grizzlies,106,Charlotte Hornets,115,1,221,9
+"Sat, Feb 10, 2024",Chicago Bulls,108,Orlando Magic,114,1,222,6
+"Sat, Feb 10, 2024",Philadelphia 76ers,119,Washington Wizards,113,0,232,-6
+"Sat, Feb 10, 2024",Houston Rockets,113,Atlanta Hawks,122,1,235,9
+"Sat, Feb 10, 2024",Indiana Pacers,125,New York Knicks,111,0,236,-14
+"Sat, Feb 10, 2024",Cleveland Cavaliers,119,Toronto Raptors,95,0,214,-24
+"Sat, Feb 10, 2024",Phoenix Suns,112,Golden State Warriors,113,1,225,1
+"Sat, Feb 10, 2024",New Orleans Pelicans,93,Portland Trail Blazers,84,0,177,-9
+"Sun, Feb 11, 2024",Boston Celtics,110,Miami Heat,106,0,216,-4
+"Sun, Feb 11, 2024",Sacramento Kings,113,Oklahoma City Thunder,127,1,240,14
+"Mon, Feb 12, 2024",Indiana Pacers,102,Charlotte Hornets,111,1,213,9
+"Mon, Feb 12, 2024",Philadelphia 76ers,123,Cleveland Cavaliers,121,0,244,-2
+"Mon, Feb 12, 2024",Chicago Bulls,136,Atlanta Hawks,126,0,262,-10
+"Mon, Feb 12, 2024",San Antonio Spurs,122,Toronto Raptors,99,0,221,-23
+"Mon, Feb 12, 2024",New York Knicks,103,Houston Rockets,105,1,208,2
+"Mon, Feb 12, 2024",New Orleans Pelicans,96,Memphis Grizzlies,87,0,183,-9
+"Mon, Feb 12, 2024",Denver Nuggets,95,Milwaukee Bucks,112,1,207,17
+"Mon, Feb 12, 2024",Washington Wizards,104,Dallas Mavericks,112,1,216,8
+"Mon, Feb 12, 2024",Golden State Warriors,129,Utah Jazz,107,0,236,-22
+"Mon, Feb 12, 2024",Minnesota Timberwolves,121,Los Angeles Clippers,100,0,221,-21
+"Tue, Feb 13, 2024",Boston Celtics,118,Brooklyn Nets,110,0,228,-8
+"Tue, Feb 13, 2024",Oklahoma City Thunder,127,Orlando Magic,113,0,240,-14
+"Tue, Feb 13, 2024",Miami Heat,123,Milwaukee Bucks,97,0,220,-26
+"Tue, Feb 13, 2024",Sacramento Kings,125,Phoenix Suns,130,1,255,5
+"Tue, Feb 13, 2024",Minnesota Timberwolves,121,Portland Trail Blazers,109,0,230,-12
+"Tue, Feb 13, 2024",Detroit Pistons,111,Los Angeles Lakers,125,1,236,14
+"Wed, Feb 14, 2024",Atlanta Hawks,99,Charlotte Hornets,122,1,221,23
+"Wed, Feb 14, 2024",New York Knicks,100,Orlando Magic,118,1,218,18
+"Wed, Feb 14, 2024",Miami Heat,109,Philadelphia 76ers,104,0,213,-5
+"Wed, Feb 14, 2024",Brooklyn Nets,86,Boston Celtics,136,1,222,50
+"Wed, Feb 14, 2024",Chicago Bulls,105,Cleveland Cavaliers,108,1,213,3
+"Wed, Feb 14, 2024",Indiana Pacers,127,Toronto Raptors,125,0,252,-2
+"Wed, Feb 14, 2024",Houston Rockets,113,Memphis Grizzlies,121,1,234,8
+"Wed, Feb 14, 2024",Washington Wizards,126,New Orleans Pelicans,133,1,259,7
+"Wed, Feb 14, 2024",San Antonio Spurs,93,Dallas Mavericks,116,1,209,23
+"Wed, Feb 14, 2024",Sacramento Kings,102,Denver Nuggets,98,0,200,-4
+"Wed, Feb 14, 2024",Detroit Pistons,100,Phoenix Suns,116,1,216,16
+"Wed, Feb 14, 2024",Los Angeles Lakers,138,Utah Jazz,122,0,260,-16
+"Wed, Feb 14, 2024",Los Angeles Clippers,130,Golden State Warriors,125,0,255,-5
+"Thu, Feb 15, 2024",Milwaukee Bucks,110,Memphis Grizzlies,113,1,223,3
+"Thu, Feb 15, 2024",Golden State Warriors,140,Utah Jazz,137,0,277,-3
+"Thu, Feb 15, 2024",Minnesota Timberwolves,128,Portland Trail Blazers,91,0,219,-37
+"Thu, Feb 22, 2024",Orlando Magic,116,Cleveland Cavaliers,109,0,225,-7
+"Thu, Feb 22, 2024",Detroit Pistons,115,Indiana Pacers,129,1,244,14
+"Thu, Feb 22, 2024",New York Knicks,110,Philadelphia 76ers,96,0,206,-14
+"Thu, Feb 22, 2024",Brooklyn Nets,93,Toronto Raptors,121,1,214,28
+"Thu, Feb 22, 2024",Phoenix Suns,113,Dallas Mavericks,123,1,236,10
+"Thu, Feb 22, 2024",Boston Celtics,129,Chicago Bulls,112,0,241,-17
+"Thu, Feb 22, 2024",Houston Rockets,105,New Orleans Pelicans,127,1,232,22
+"Thu, Feb 22, 2024",Los Angeles Clippers,107,Oklahoma City Thunder,129,1,236,22
+"Thu, Feb 22, 2024",Washington Wizards,110,Denver Nuggets,130,1,240,20
+"Thu, Feb 22, 2024",Charlotte Hornets,115,Utah Jazz,107,0,222,-8
+"Thu, Feb 22, 2024",Los Angeles Lakers,110,Golden State Warriors,128,1,238,18
+"Thu, Feb 22, 2024",San Antonio Spurs,122,Sacramento Kings,127,1,249,5
+"Fri, Feb 23, 2024",Toronto Raptors,123,Atlanta Hawks,121,0,244,-2
+"Fri, Feb 23, 2024",Cleveland Cavaliers,97,Philadelphia 76ers,104,1,201,7
+"Fri, Feb 23, 2024",Phoenix Suns,110,Houston Rockets,114,1,224,4
+"Fri, Feb 23, 2024",Los Angeles Clippers,101,Memphis Grizzlies,95,0,196,-6
+"Fri, Feb 23, 2024",Miami Heat,106,New Orleans Pelicans,95,0,201,-11
+"Fri, Feb 23, 2024",Washington Wizards,106,Oklahoma City Thunder,147,1,253,41
+"Fri, Feb 23, 2024",Charlotte Hornets,84,Golden State Warriors,97,1,181,13
+"Fri, Feb 23, 2024",Milwaukee Bucks,112,Minnesota Timberwolves,107,0,219,-5
+"Fri, Feb 23, 2024",Denver Nuggets,127,Portland Trail Blazers,112,0,239,-15
+"Fri, Feb 23, 2024",San Antonio Spurs,118,Los Angeles Lakers,123,1,241,5
+"Sat, Feb 24, 2024",Orlando Magic,112,Detroit Pistons,109,0,221,-3
+"Sat, Feb 24, 2024",Boston Celtics,116,New York Knicks,102,0,218,-14
+"Sat, Feb 24, 2024",Brooklyn Nets,86,Minnesota Timberwolves,101,1,187,15
+"Sun, Feb 25, 2024",Milwaukee Bucks,119,Philadelphia 76ers,98,0,217,-21
+"Sun, Feb 25, 2024",Los Angeles Lakers,113,Phoenix Suns,123,1,236,10
+"Sun, Feb 25, 2024",Dallas Mavericks,111,Indiana Pacers,133,1,244,22
+"Sun, Feb 25, 2024",Cleveland Cavaliers,114,Washington Wizards,105,0,219,-9
+"Sun, Feb 25, 2024",Orlando Magic,92,Atlanta Hawks,109,1,201,17
+"Sun, Feb 25, 2024",Denver Nuggets,119,Golden State Warriors,103,0,222,-16
+"Sun, Feb 25, 2024",Oklahoma City Thunder,123,Houston Rockets,110,0,233,-13
+"Sun, Feb 25, 2024",Chicago Bulls,114,New Orleans Pelicans,106,0,220,-8
+"Sun, Feb 25, 2024",San Antonio Spurs,109,Utah Jazz,128,1,237,19
+"Sun, Feb 25, 2024",Charlotte Hornets,93,Portland Trail Blazers,80,0,173,-13
+"Sun, Feb 25, 2024",Sacramento Kings,123,Los Angeles Clippers,107,0,230,-16
+"Mon, Feb 26, 2024",Toronto Raptors,130,Indiana Pacers,122,0,252,-8
+"Mon, Feb 26, 2024",Detroit Pistons,111,New York Knicks,113,1,224,2
+"Mon, Feb 26, 2024",Brooklyn Nets,111,Memphis Grizzlies,86,0,197,-25
+"Mon, Feb 26, 2024",Miami Heat,121,Sacramento Kings,110,0,231,-11
+"Tue, Feb 27, 2024",Dallas Mavericks,119,Cleveland Cavaliers,121,1,240,2
+"Tue, Feb 27, 2024",Brooklyn Nets,81,Orlando Magic,108,1,189,27
+"Tue, Feb 27, 2024",Golden State Warriors,123,Washington Wizards,112,0,235,-11
+"Tue, Feb 27, 2024",Utah Jazz,97,Atlanta Hawks,124,1,221,27
+"Tue, Feb 27, 2024",Philadelphia 76ers,99,Boston Celtics,117,1,216,18
+"Tue, Feb 27, 2024",New Orleans Pelicans,115,New York Knicks,92,0,207,-23
+"Tue, Feb 27, 2024",Detroit Pistons,105,Chicago Bulls,95,0,200,-10
+"Tue, Feb 27, 2024",Charlotte Hornets,85,Milwaukee Bucks,123,1,208,38
+"Tue, Feb 27, 2024",San Antonio Spurs,105,Minnesota Timberwolves,114,1,219,9
+"Tue, Feb 27, 2024",Houston Rockets,95,Oklahoma City Thunder,112,1,207,17
+"Tue, Feb 27, 2024",Miami Heat,106,Portland Trail Blazers,96,0,202,-10
+"Wed, Feb 28, 2024",New Orleans Pelicans,114,Indiana Pacers,123,1,237,9
+"Wed, Feb 28, 2024",Dallas Mavericks,136,Toronto Raptors,125,0,261,-11
+"Wed, Feb 28, 2024",Cleveland Cavaliers,123,Chicago Bulls,132,1,255,9
+"Wed, Feb 28, 2024",Memphis Grizzlies,101,Minnesota Timberwolves,110,1,211,9
+"Wed, Feb 28, 2024",Sacramento Kings,96,Denver Nuggets,117,1,213,21
+"Wed, Feb 28, 2024",Los Angeles Lakers,116,Los Angeles Clippers,112,0,228,-4
+"Thu, Feb 29, 2024",Milwaukee Bucks,111,Charlotte Hornets,99,0,210,-12
+"Thu, Feb 29, 2024",Utah Jazz,107,Orlando Magic,115,1,222,8
+"Thu, Feb 29, 2024",Atlanta Hawks,97,Brooklyn Nets,124,1,221,27
+"Thu, Feb 29, 2024",Golden State Warriors,110,New York Knicks,99,0,209,-11
+"Thu, Feb 29, 2024",Oklahoma City Thunder,118,San Antonio Spurs,132,1,250,14
+"Thu, Feb 29, 2024",Houston Rockets,105,Phoenix Suns,110,1,215,5
+"Thu, Feb 29, 2024",Miami Heat,97,Denver Nuggets,103,1,200,6
+"Thu, Feb 29, 2024",Washington Wizards,131,Los Angeles Lakers,134,1,265,3
+"Fri, Mar 1, 2024",Cleveland Cavaliers,110,Detroit Pistons,100,0,210,-10
+"Fri, Mar 1, 2024",Charlotte Hornets,114,Philadelphia 76ers,121,1,235,7
+"Fri, Mar 1, 2024",Dallas Mavericks,110,Boston Celtics,138,1,248,28
+"Fri, Mar 1, 2024",Golden State Warriors,120,Toronto Raptors,105,0,225,-15
+"Fri, Mar 1, 2024",Portland Trail Blazers,122,Memphis Grizzlies,92,0,214,-30
+"Fri, Mar 1, 2024",Sacramento Kings,124,Minnesota Timberwolves,120,0,244,-4
+"Fri, Mar 1, 2024",Indiana Pacers,102,New Orleans Pelicans,129,1,231,27
+"Fri, Mar 1, 2024",Milwaukee Bucks,113,Chicago Bulls,97,0,210,-16
+"Fri, Mar 1, 2024",Washington Wizards,115,Los Angeles Clippers,140,1,255,25
+"Sat, Mar 2, 2024",Atlanta Hawks,102,Brooklyn Nets,114,1,216,12
+"Sat, Mar 2, 2024",Utah Jazz,120,Miami Heat,126,1,246,6
+"Sat, Mar 2, 2024",Portland Trail Blazers,107,Memphis Grizzlies,100,0,207,-7
+"Sat, Mar 2, 2024",Denver Nuggets,124,Los Angeles Lakers,114,0,238,-10
+"Sat, Mar 2, 2024",Houston Rockets,118,Phoenix Suns,109,0,227,-9
+"Sun, Mar 3, 2024",Philadelphia 76ers,120,Dallas Mavericks,116,0,236,-4
+"Sun, Mar 3, 2024",Golden State Warriors,88,Boston Celtics,140,1,228,52
+"Sun, Mar 3, 2024",Los Angeles Clippers,89,Minnesota Timberwolves,88,0,177,-1
+"Sun, Mar 3, 2024",Detroit Pistons,91,Orlando Magic,113,1,204,22
+"Sun, Mar 3, 2024",Charlotte Hornets,106,Toronto Raptors,111,1,217,5
+"Sun, Mar 3, 2024",New York Knicks,107,Cleveland Cavaliers,98,0,205,-9
+"Sun, Mar 3, 2024",Indiana Pacers,105,San Antonio Spurs,117,1,222,12
+"Sun, Mar 3, 2024",Oklahoma City Thunder,118,Phoenix Suns,110,0,228,-8
+"Mon, Mar 4, 2024",Memphis Grizzlies,106,Brooklyn Nets,102,0,208,-4
+"Mon, Mar 4, 2024",Los Angeles Clippers,106,Milwaukee Bucks,113,1,219,7
+"Mon, Mar 4, 2024",Portland Trail Blazers,114,Minnesota Timberwolves,119,1,233,5
+"Mon, Mar 4, 2024",Washington Wizards,115,Utah Jazz,127,1,242,12
+"Mon, Mar 4, 2024",Chicago Bulls,113,Sacramento Kings,109,0,222,-4
+"Mon, Mar 4, 2024",Oklahoma City Thunder,104,Los Angeles Lakers,116,1,220,12
+"Tue, Mar 5, 2024",Orlando Magic,101,Charlotte Hornets,89,0,190,-12
+"Tue, Mar 5, 2024",Philadelphia 76ers,107,Brooklyn Nets,112,1,219,5
+"Tue, Mar 5, 2024",Boston Celtics,104,Cleveland Cavaliers,105,1,209,1
+"Tue, Mar 5, 2024",Detroit Pistons,110,Miami Heat,118,1,228,8
+"Tue, Mar 5, 2024",Atlanta Hawks,116,New York Knicks,100,0,216,-16
+"Tue, Mar 5, 2024",New Orleans Pelicans,139,Toronto Raptors,98,0,237,-41
+"Tue, Mar 5, 2024",San Antonio Spurs,101,Houston Rockets,114,1,215,13
+"Tue, Mar 5, 2024",Indiana Pacers,137,Dallas Mavericks,120,0,257,-17
+"Tue, Mar 5, 2024",Phoenix Suns,117,Denver Nuggets,107,0,224,-10
+"Wed, Mar 6, 2024",Orlando Magic,119,Washington Wizards,109,0,228,-10
+"Wed, Mar 6, 2024",Cleveland Cavaliers,101,Atlanta Hawks,112,1,213,11
+"Wed, Mar 6, 2024",Los Angeles Clippers,122,Houston Rockets,116,0,238,-6
+"Wed, Mar 6, 2024",Memphis Grizzlies,115,Philadelphia 76ers,109,0,224,-6
+"Wed, Mar 6, 2024",Chicago Bulls,119,Utah Jazz,117,0,236,-2
+"Wed, Mar 6, 2024",Milwaukee Bucks,90,Golden State Warriors,125,1,215,35
+"Wed, Mar 6, 2024",Oklahoma City Thunder,128,Portland Trail Blazers,120,0,248,-8
+"Wed, Mar 6, 2024",Sacramento Kings,130,Los Angeles Lakers,120,0,250,-10
+"Thu, Mar 7, 2024",Brooklyn Nets,112,Detroit Pistons,118,1,230,6
+"Thu, Mar 7, 2024",Minnesota Timberwolves,113,Indiana Pacers,111,0,224,-2
+"Thu, Mar 7, 2024",Miami Heat,108,Dallas Mavericks,114,1,222,6
+"Thu, Mar 7, 2024",Toronto Raptors,113,Phoenix Suns,120,1,233,7
+"Thu, Mar 7, 2024",Boston Celtics,109,Denver Nuggets,115,1,224,6
+"Thu, Mar 7, 2024",Chicago Bulls,125,Golden State Warriors,122,0,247,-3
+"Thu, Mar 7, 2024",San Antonio Spurs,129,Sacramento Kings,131,1,260,2
+"Fri, Mar 8, 2024",New Orleans Pelicans,103,Philadelphia 76ers,95,0,198,-8
+"Fri, Mar 8, 2024",Charlotte Hornets,100,Washington Wizards,112,1,212,12
+"Fri, Mar 8, 2024",Minnesota Timberwolves,104,Cleveland Cavaliers,113,1,217,9
+"Fri, Mar 8, 2024",Orlando Magic,74,New York Knicks,98,1,172,24
+"Fri, Mar 8, 2024",Atlanta Hawks,99,Memphis Grizzlies,92,0,191,-7
+"Fri, Mar 8, 2024",Miami Heat,100,Oklahoma City Thunder,107,1,207,7
+"Fri, Mar 8, 2024",Milwaukee Bucks,122,Los Angeles Lakers,123,1,245,1
+"Fri, Mar 8, 2024",Houston Rockets,123,Portland Trail Blazers,107,0,230,-16
+"Sat, Mar 9, 2024",Chicago Bulls,102,Los Angeles Clippers,112,1,214,10
+"Sat, Mar 9, 2024",Brooklyn Nets,99,Charlotte Hornets,110,1,209,11
+"Sat, Mar 9, 2024",Dallas Mavericks,142,Detroit Pistons,124,0,266,-18
+"Sat, Mar 9, 2024",San Antonio Spurs,126,Golden State Warriors,113,0,239,-13
+"Sat, Mar 9, 2024",Boston Celtics,117,Phoenix Suns,107,0,224,-10
+"Sat, Mar 9, 2024",Utah Jazz,121,Denver Nuggets,142,1,263,21
+"Sat, Mar 9, 2024",Toronto Raptors,118,Portland Trail Blazers,128,1,246,10
+"Sun, Mar 10, 2024",Milwaukee Bucks,124,Los Angeles Clippers,117,0,241,-7
+"Sun, Mar 10, 2024",New Orleans Pelicans,116,Atlanta Hawks,103,0,219,-13
+"Sun, Mar 10, 2024",Washington Wizards,110,Miami Heat,108,0,218,-2
+"Sun, Mar 10, 2024",Indiana Pacers,111,Orlando Magic,97,0,208,-14
+"Sun, Mar 10, 2024",Houston Rockets,112,Sacramento Kings,104,0,216,-8
+"Sun, Mar 10, 2024",Brooklyn Nets,120,Cleveland Cavaliers,101,0,221,-19
+"Sun, Mar 10, 2024",Philadelphia 76ers,79,New York Knicks,73,0,152,-6
+"Sun, Mar 10, 2024",Memphis Grizzlies,93,Oklahoma City Thunder,124,1,217,31
+"Sun, Mar 10, 2024",Minnesota Timberwolves,109,Los Angeles Lakers,120,1,229,11
+"Mon, Mar 11, 2024",Charlotte Hornets,97,Detroit Pistons,114,1,211,17
+"Mon, Mar 11, 2024",Phoenix Suns,117,Cleveland Cavaliers,111,0,228,-6
+"Mon, Mar 11, 2024",Dallas Mavericks,127,Chicago Bulls,92,0,219,-35
+"Mon, Mar 11, 2024",Golden State Warriors,112,San Antonio Spurs,102,0,214,-10
+"Mon, Mar 11, 2024",Toronto Raptors,119,Denver Nuggets,125,1,244,6
+"Mon, Mar 11, 2024",Boston Celtics,121,Portland Trail Blazers,99,0,220,-22
+"Tue, Mar 12, 2024",Philadelphia 76ers,79,New York Knicks,106,1,185,27
+"Tue, Mar 12, 2024",Washington Wizards,97,Memphis Grizzlies,109,1,206,12
+"Tue, Mar 12, 2024",Indiana Pacers,121,Oklahoma City Thunder,111,0,232,-10
+"Tue, Mar 12, 2024",Houston Rockets,103,San Antonio Spurs,101,0,204,-2
+"Tue, Mar 12, 2024",Boston Celtics,123,Utah Jazz,107,0,230,-16
+"Tue, Mar 12, 2024",Minnesota Timberwolves,118,Los Angeles Clippers,100,0,218,-18
+"Tue, Mar 12, 2024",Milwaukee Bucks,94,Sacramento Kings,129,1,223,35
+"Wed, Mar 13, 2024",Toronto Raptors,104,Detroit Pistons,113,1,217,9
+"Wed, Mar 13, 2024",Brooklyn Nets,106,Orlando Magic,114,1,220,8
+"Wed, Mar 13, 2024",Chicago Bulls,132,Indiana Pacers,129,0,261,-3
+"Wed, Mar 13, 2024",Denver Nuggets,100,Miami Heat,88,0,188,-12
+"Wed, Mar 13, 2024",Charlotte Hornets,110,Memphis Grizzlies,98,0,208,-12
+"Wed, Mar 13, 2024",Cleveland Cavaliers,116,New Orleans Pelicans,95,0,211,-21
+"Wed, Mar 13, 2024",Golden State Warriors,99,Dallas Mavericks,109,1,208,10
+"Wed, Mar 13, 2024",Atlanta Hawks,102,Portland Trail Blazers,106,1,208,4
+"Wed, Mar 13, 2024",Los Angeles Lakers,107,Sacramento Kings,120,1,227,13
+"Thu, Mar 14, 2024",Phoenix Suns,112,Boston Celtics,127,1,239,15
+"Thu, Mar 14, 2024",Los Angeles Clippers,126,Chicago Bulls,111,0,237,-15
+"Thu, Mar 14, 2024",Washington Wizards,119,Houston Rockets,135,1,254,16
+"Thu, Mar 14, 2024",Philadelphia 76ers,105,Milwaukee Bucks,114,1,219,9
+"Thu, Mar 14, 2024",Dallas Mavericks,119,Oklahoma City Thunder,126,1,245,7
+"Thu, Mar 14, 2024",New York Knicks,105,Portland Trail Blazers,93,0,198,-12
+"Fri, Mar 15, 2024",Phoenix Suns,107,Charlotte Hornets,96,0,203,-11
+"Fri, Mar 15, 2024",Miami Heat,108,Detroit Pistons,95,0,203,-13
+"Fri, Mar 15, 2024",Orlando Magic,113,Toronto Raptors,103,0,216,-10
+"Fri, Mar 15, 2024",Los Angeles Clippers,104,New Orleans Pelicans,112,1,216,8
+"Fri, Mar 15, 2024",Denver Nuggets,117,San Antonio Spurs,106,0,223,-11
+"Fri, Mar 15, 2024",Atlanta Hawks,122,Utah Jazz,124,1,246,2
+"Sat, Mar 16, 2024",Cleveland Cavaliers,103,Houston Rockets,117,1,220,14
+"Sat, Mar 16, 2024",Brooklyn Nets,100,Indiana Pacers,121,1,221,21
+"Sat, Mar 16, 2024",Portland Trail Blazers,107,New Orleans Pelicans,126,1,233,19
+"Sat, Mar 16, 2024",Charlotte Hornets,98,Philadelphia 76ers,109,1,207,11
+"Sat, Mar 16, 2024",Washington Wizards,98,Chicago Bulls,127,1,225,29
+"Sat, Mar 16, 2024",Oklahoma City Thunder,118,Memphis Grizzlies,112,0,230,-6
+"Sat, Mar 16, 2024",Golden State Warriors,128,Los Angeles Lakers,121,0,249,-7
+"Sat, Mar 16, 2024",Minnesota Timberwolves,119,Utah Jazz,100,0,219,-19
+"Sat, Mar 16, 2024",New York Knicks,98,Sacramento Kings,91,0,189,-7
+"Sun, Mar 17, 2024",Phoenix Suns,129,Milwaukee Bucks,140,1,269,11
+"Sun, Mar 17, 2024",Miami Heat,104,Detroit Pistons,101,0,205,-3
+"Sun, Mar 17, 2024",Denver Nuggets,105,Dallas Mavericks,107,1,212,2
+"Sun, Mar 17, 2024",Toronto Raptors,96,Orlando Magic,111,1,207,15
+"Sun, Mar 17, 2024",Boston Celtics,130,Washington Wizards,104,0,234,-26
+"Sun, Mar 17, 2024",Brooklyn Nets,115,San Antonio Spurs,122,1,237,7
+"Sun, Mar 17, 2024",Atlanta Hawks,110,Los Angeles Clippers,93,0,203,-17
+"Mon, Mar 18, 2024",Cleveland Cavaliers,108,Indiana Pacers,103,0,211,-5
+"Mon, Mar 18, 2024",Detroit Pistons,94,Boston Celtics,119,1,213,25
+"Mon, Mar 18, 2024",Miami Heat,91,Philadelphia 76ers,98,1,189,7
+"Mon, Mar 18, 2024",Portland Trail Blazers,107,Chicago Bulls,110,1,217,3
+"Mon, Mar 18, 2024",Minnesota Timberwolves,114,Utah Jazz,104,0,218,-10
+"Mon, Mar 18, 2024",New York Knicks,119,Golden State Warriors,112,0,231,-7
+"Mon, Mar 18, 2024",Memphis Grizzlies,111,Sacramento Kings,121,1,232,10
+"Mon, Mar 18, 2024",Atlanta Hawks,105,Los Angeles Lakers,136,1,241,31
+"Tue, Mar 19, 2024",Charlotte Hornets,92,Orlando Magic,112,1,204,20
+"Tue, Mar 19, 2024",Houston Rockets,137,Washington Wizards,114,0,251,-23
+"Tue, Mar 19, 2024",New Orleans Pelicans,104,Brooklyn Nets,91,0,195,-13
+"Tue, Mar 19, 2024",Dallas Mavericks,113,San Antonio Spurs,107,0,220,-6
+"Tue, Mar 19, 2024",Denver Nuggets,115,Minnesota Timberwolves,112,0,227,-3
+"Wed, Mar 20, 2024",Miami Heat,107,Cleveland Cavaliers,104,0,211,-3
+"Wed, Mar 20, 2024",Indiana Pacers,122,Detroit Pistons,103,0,225,-19
+"Wed, Mar 20, 2024",Milwaukee Bucks,119,Boston Celtics,122,1,241,3
+"Wed, Mar 20, 2024",Sacramento Kings,123,Toronto Raptors,89,0,212,-34
+"Wed, Mar 20, 2024",Utah Jazz,107,Oklahoma City Thunder,119,1,226,12
+"Wed, Mar 20, 2024",Memphis Grizzlies,116,Golden State Warriors,137,1,253,21
+"Wed, Mar 20, 2024",Philadelphia 76ers,102,Phoenix Suns,115,1,217,13
+"Wed, Mar 20, 2024",Los Angeles Clippers,116,Portland Trail Blazers,103,0,219,-13
+"Thu, Mar 21, 2024",New Orleans Pelicans,106,Orlando Magic,121,1,227,15
+"Thu, Mar 21, 2024",Sacramento Kings,102,Washington Wizards,109,1,211,7
+"Thu, Mar 21, 2024",Chicago Bulls,117,Houston Rockets,127,1,244,10
+"Thu, Mar 21, 2024",Brooklyn Nets,108,Milwaukee Bucks,115,1,223,7
+"Thu, Mar 21, 2024",Utah Jazz,97,Dallas Mavericks,113,1,210,16
+"Thu, Mar 21, 2024",New York Knicks,100,Denver Nuggets,113,1,213,13
+"Thu, Mar 21, 2024",Atlanta Hawks,115,Phoenix Suns,128,1,243,13
+"Fri, Mar 22, 2024",Boston Celtics,129,Detroit Pistons,102,0,231,-27
+"Fri, Mar 22, 2024",Oklahoma City Thunder,123,Toronto Raptors,103,0,226,-20
+"Fri, Mar 22, 2024",New Orleans Pelicans,111,Miami Heat,88,0,199,-23
+"Fri, Mar 22, 2024",Cleveland Cavaliers,91,Minnesota Timberwolves,104,1,195,13
+"Fri, Mar 22, 2024",Memphis Grizzlies,99,San Antonio Spurs,97,0,196,-2
+"Fri, Mar 22, 2024",Indiana Pacers,123,Golden State Warriors,111,0,234,-12
+"Fri, Mar 22, 2024",Los Angeles Clippers,125,Portland Trail Blazers,117,0,242,-8
+"Fri, Mar 22, 2024",Philadelphia 76ers,94,Los Angeles Lakers,101,1,195,7
+"Sat, Mar 23, 2024",Brooklyn Nets,93,New York Knicks,105,1,198,12
+"Sat, Mar 23, 2024",Sacramento Kings,109,Orlando Magic,107,0,216,-2
+"Sat, Mar 23, 2024",Charlotte Hornets,91,Atlanta Hawks,132,1,223,41
+"Sat, Mar 23, 2024",Boston Celtics,124,Chicago Bulls,113,0,237,-11
+"Sat, Mar 23, 2024",Utah Jazz,119,Houston Rockets,147,1,266,28
+"Sat, Mar 23, 2024",Phoenix Suns,131,San Antonio Spurs,106,0,237,-25
+"Sat, Mar 23, 2024",Toronto Raptors,109,Washington Wizards,112,1,221,3
+"Sat, Mar 23, 2024",Denver Nuggets,114,Portland Trail Blazers,111,0,225,-3
+"Sun, Mar 24, 2024",New Orleans Pelicans,114,Detroit Pistons,101,0,215,-13
+"Sun, Mar 24, 2024",Philadelphia 76ers,121,Los Angeles Clippers,107,0,228,-14
+"Sun, Mar 24, 2024",Cleveland Cavaliers,84,Miami Heat,121,1,205,37
+"Sun, Mar 24, 2024",Oklahoma City Thunder,93,Milwaukee Bucks,118,1,211,25
+"Sun, Mar 24, 2024",Golden State Warriors,110,Minnesota Timberwolves,114,1,224,4
+"Sun, Mar 24, 2024",Indiana Pacers,145,Los Angeles Lakers,150,1,295,5
+"Mon, Mar 25, 2024",Charlotte Hornets,92,Cleveland Cavaliers,115,1,207,23
+"Mon, Mar 25, 2024",Boston Celtics,118,Atlanta Hawks,120,1,238,2
+"Mon, Mar 25, 2024",Detroit Pistons,99,New York Knicks,124,1,223,25
+"Mon, Mar 25, 2024",Brooklyn Nets,96,Toronto Raptors,88,0,184,-8
+"Mon, Mar 25, 2024",Washington Wizards,107,Chicago Bulls,105,0,212,-2
+"Mon, Mar 25, 2024",Portland Trail Blazers,92,Houston Rockets,110,1,202,18
+"Mon, Mar 25, 2024",Phoenix Suns,102,San Antonio Spurs,104,1,206,2
+"Mon, Mar 25, 2024",Memphis Grizzlies,103,Denver Nuggets,128,1,231,25
+"Mon, Mar 25, 2024",Dallas Mavericks,115,Utah Jazz,105,0,220,-10
+"Mon, Mar 25, 2024",Philadelphia 76ers,96,Sacramento Kings,108,1,204,12
+"Mon, Mar 25, 2024",Indiana Pacers,133,Los Angeles Clippers,116,0,249,-17
+"Tue, Mar 26, 2024",Golden State Warriors,113,Miami Heat,92,0,205,-21
+"Tue, Mar 26, 2024",Los Angeles Lakers,128,Milwaukee Bucks,124,0,252,-4
+"Tue, Mar 26, 2024",Oklahoma City Thunder,119,New Orleans Pelicans,112,0,231,-7
+"Tue, Mar 26, 2024",Dallas Mavericks,132,Sacramento Kings,96,0,228,-36
+"Wed, Mar 27, 2024",Cleveland Cavaliers,111,Charlotte Hornets,118,1,229,7
+"Wed, Mar 27, 2024",Golden State Warriors,101,Orlando Magic,93,0,194,-8
+"Wed, Mar 27, 2024",Brooklyn Nets,122,Washington Wizards,119,0,241,-3
+"Wed, Mar 27, 2024",Portland Trail Blazers,106,Atlanta Hawks,120,1,226,14
+"Wed, Mar 27, 2024",Los Angeles Clippers,108,Philadelphia 76ers,107,0,215,-1
+"Wed, Mar 27, 2024",New York Knicks,145,Toronto Raptors,101,0,246,-44
+"Wed, Mar 27, 2024",Indiana Pacers,99,Chicago Bulls,125,1,224,26
+"Wed, Mar 27, 2024",Los Angeles Lakers,136,Memphis Grizzlies,124,0,260,-12
+"Wed, Mar 27, 2024",Detroit Pistons,91,Minnesota Timberwolves,106,1,197,15
+"Wed, Mar 27, 2024",Houston Rockets,132,Oklahoma City Thunder,126,0,258,-6
+"Wed, Mar 27, 2024",San Antonio Spurs,118,Utah Jazz,111,0,229,-7
+"Wed, Mar 27, 2024",Phoenix Suns,104,Denver Nuggets,97,0,201,-7
+"Thu, Mar 28, 2024",Boston Celtics,122,Atlanta Hawks,123,1,245,1
+"Thu, Mar 28, 2024",Milwaukee Bucks,100,New Orleans Pelicans,107,1,207,7
+"Fri, Mar 29, 2024",Golden State Warriors,115,Charlotte Hornets,97,0,212,-18
+"Fri, Mar 29, 2024",Los Angeles Lakers,90,Indiana Pacers,109,1,199,19
+"Fri, Mar 29, 2024",Los Angeles Clippers,100,Orlando Magic,97,0,197,-3
+"Fri, Mar 29, 2024",Detroit Pistons,96,Washington Wizards,87,0,183,-9
+"Fri, Mar 29, 2024",Chicago Bulls,108,Brooklyn Nets,125,1,233,17
+"Fri, Mar 29, 2024",Philadelphia 76ers,114,Cleveland Cavaliers,117,1,231,3
+"Fri, Mar 29, 2024",Portland Trail Blazers,82,Miami Heat,142,1,224,60
+"Fri, Mar 29, 2024",Phoenix Suns,103,Oklahoma City Thunder,128,1,231,25
+"Fri, Mar 29, 2024",New York Knicks,126,San Antonio Spurs,130,1,256,4
+"Fri, Mar 29, 2024",Minnesota Timberwolves,111,Denver Nuggets,98,0,209,-13
+"Fri, Mar 29, 2024",Houston Rockets,101,Utah Jazz,100,0,201,-1
+"Fri, Mar 29, 2024",Dallas Mavericks,107,Sacramento Kings,103,0,210,-4
+"Sat, Mar 30, 2024",Boston Celtics,104,New Orleans Pelicans,92,0,196,-12
+"Sat, Mar 30, 2024",Memphis Grizzlies,88,Orlando Magic,118,1,206,30
+"Sat, Mar 30, 2024",Milwaukee Bucks,122,Atlanta Hawks,113,0,235,-9
+"Sun, Mar 31, 2024",Cleveland Cavaliers,101,Denver Nuggets,130,1,231,29
+"Sun, Mar 31, 2024",Los Angeles Lakers,116,Brooklyn Nets,104,0,220,-12
+"Sun, Mar 31, 2024",Los Angeles Clippers,130,Charlotte Hornets,118,0,248,-12
+"Sun, Mar 31, 2024",Philadelphia 76ers,135,Toronto Raptors,120,0,255,-15
+"Sun, Mar 31, 2024",Miami Heat,119,Washington Wizards,107,0,226,-12
+"Sun, Mar 31, 2024",Dallas Mavericks,125,Houston Rockets,107,0,232,-18
+"Sun, Mar 31, 2024",Chicago Bulls,109,Minnesota Timberwolves,101,0,210,-8
+"Sun, Mar 31, 2024",Oklahoma City Thunder,113,New York Knicks,112,0,225,-1
+"Sun, Mar 31, 2024",Golden State Warriors,117,San Antonio Spurs,113,0,230,-4
+"Sun, Mar 31, 2024",Utah Jazz,106,Sacramento Kings,127,1,233,21
+"Mon, Apr 1, 2024",Boston Celtics,118,Charlotte Hornets,104,0,222,-14
+"Mon, Apr 1, 2024",Memphis Grizzlies,110,Detroit Pistons,108,0,218,-2
+"Mon, Apr 1, 2024",Brooklyn Nets,111,Indiana Pacers,133,1,244,22
+"Mon, Apr 1, 2024",Portland Trail Blazers,103,Orlando Magic,104,1,207,1
+"Mon, Apr 1, 2024",Atlanta Hawks,113,Chicago Bulls,101,0,214,-12
+"Mon, Apr 1, 2024",Phoenix Suns,124,New Orleans Pelicans,111,0,235,-13
+"Tue, Apr 2, 2024",Los Angeles Lakers,128,Toronto Raptors,111,0,239,-17
+"Tue, Apr 2, 2024",Milwaukee Bucks,113,Washington Wizards,117,1,230,4
+"Tue, Apr 2, 2024",New York Knicks,99,Miami Heat,109,1,208,10
+"Tue, Apr 2, 2024",Oklahoma City Thunder,105,Philadelphia 76ers,109,1,214,4
+"Tue, Apr 2, 2024",Houston Rockets,106,Minnesota Timberwolves,113,1,219,7
+"Tue, Apr 2, 2024",San Antonio Spurs,105,Denver Nuggets,110,1,215,5
+"Tue, Apr 2, 2024",Cleveland Cavaliers,129,Utah Jazz,113,0,242,-16
+"Tue, Apr 2, 2024",Dallas Mavericks,100,Golden State Warriors,104,1,204,4
+"Tue, Apr 2, 2024",Los Angeles Clippers,95,Sacramento Kings,109,1,204,14
+"Wed, Apr 3, 2024",Portland Trail Blazers,89,Charlotte Hornets,86,0,175,-3
+"Wed, Apr 3, 2024",Los Angeles Lakers,125,Washington Wizards,120,0,245,-5
+"Wed, Apr 3, 2024",Detroit Pistons,113,Atlanta Hawks,121,1,234,8
+"Wed, Apr 3, 2024",Oklahoma City Thunder,100,Boston Celtics,135,1,235,35
+"Wed, Apr 3, 2024",Indiana Pacers,111,Brooklyn Nets,115,1,226,4
+"Wed, Apr 3, 2024",Memphis Grizzlies,111,Milwaukee Bucks,101,0,212,-10
+"Wed, Apr 3, 2024",Toronto Raptors,85,Minnesota Timberwolves,133,1,218,48
+"Wed, Apr 3, 2024",Orlando Magic,117,New Orleans Pelicans,108,0,225,-9
+"Wed, Apr 3, 2024",Cleveland Cavaliers,101,Phoenix Suns,122,1,223,21
+"Thu, Apr 4, 2024",Atlanta Hawks,95,Dallas Mavericks,109,1,204,14
+"Thu, Apr 4, 2024",Philadelphia 76ers,109,Miami Heat,105,0,214,-4
+"Thu, Apr 4, 2024",Sacramento Kings,109,New York Knicks,120,1,229,11
+"Thu, Apr 4, 2024",Golden State Warriors,133,Houston Rockets,110,0,243,-23
+"Thu, Apr 4, 2024",Denver Nuggets,100,Los Angeles Clippers,102,1,202,2
+"Fri, Apr 5, 2024",Orlando Magic,115,Charlotte Hornets,124,1,239,9
+"Fri, Apr 5, 2024",Oklahoma City Thunder,112,Indiana Pacers,126,1,238,14
+"Fri, Apr 5, 2024",Portland Trail Blazers,108,Washington Wizards,102,0,210,-6
+"Fri, Apr 5, 2024",Sacramento Kings,100,Boston Celtics,101,1,201,1
+"Fri, Apr 5, 2024",New York Knicks,100,Chicago Bulls,108,1,208,8
+"Fri, Apr 5, 2024",Miami Heat,119,Houston Rockets,104,0,223,-15
+"Fri, Apr 5, 2024",Detroit Pistons,90,Memphis Grizzlies,108,1,198,18
+"Fri, Apr 5, 2024",Toronto Raptors,117,Milwaukee Bucks,111,0,228,-6
+"Fri, Apr 5, 2024",San Antonio Spurs,111,New Orleans Pelicans,109,0,220,-2
+"Fri, Apr 5, 2024",Golden State Warriors,106,Dallas Mavericks,108,1,214,2
+"Fri, Apr 5, 2024",Minnesota Timberwolves,87,Phoenix Suns,97,1,184,10
+"Fri, Apr 5, 2024",Utah Jazz,102,Los Angeles Clippers,131,1,233,29
+"Sat, Apr 6, 2024",Cleveland Cavaliers,97,Los Angeles Lakers,116,1,213,19
+"Sat, Apr 6, 2024",Detroit Pistons,103,Brooklyn Nets,113,1,216,10
+"Sat, Apr 6, 2024",Philadelphia 76ers,116,Memphis Grizzlies,96,0,212,-20
+"Sat, Apr 6, 2024",Atlanta Hawks,110,Denver Nuggets,142,1,252,32
+"Sun, Apr 7, 2024",Houston Rockets,136,Dallas Mavericks,147,1,283,11
+"Sun, Apr 7, 2024",Cleveland Cavaliers,118,Los Angeles Clippers,120,1,238,2
+"Sun, Apr 7, 2024",Miami Heat,115,Indiana Pacers,117,1,232,2
+"Sun, Apr 7, 2024",Portland Trail Blazers,107,Boston Celtics,124,1,231,17
+"Sun, Apr 7, 2024",Oklahoma City Thunder,121,Charlotte Hornets,118,0,239,-3
+"Sun, Apr 7, 2024",Chicago Bulls,98,Orlando Magic,113,1,211,15
+"Sun, Apr 7, 2024",New Orleans Pelicans,113,Phoenix Suns,105,0,218,-8
+"Sun, Apr 7, 2024",Washington Wizards,122,Toronto Raptors,130,1,252,8
+"Sun, Apr 7, 2024",New York Knicks,122,Milwaukee Bucks,109,0,231,-13
+"Sun, Apr 7, 2024",Philadelphia 76ers,133,San Antonio Spurs,126,0,259,-7
+"Sun, Apr 7, 2024",Sacramento Kings,107,Brooklyn Nets,77,0,184,-30
+"Sun, Apr 7, 2024",Utah Jazz,110,Golden State Warriors,118,1,228,8
+"Sun, Apr 7, 2024",Minnesota Timberwolves,127,Los Angeles Lakers,117,0,244,-10
+"Tue, Apr 9, 2024",Dallas Mavericks,130,Charlotte Hornets,104,0,234,-26
+"Tue, Apr 9, 2024",Detroit Pistons,102,Philadelphia 76ers,120,1,222,18
+"Tue, Apr 9, 2024",Indiana Pacers,140,Toronto Raptors,123,0,263,-17
+"Tue, Apr 9, 2024",Miami Heat,117,Atlanta Hawks,111,0,228,-6
+"Tue, Apr 9, 2024",Boston Celtics,91,Milwaukee Bucks,104,1,195,13
+"Tue, Apr 9, 2024",New York Knicks,128,Chicago Bulls,117,0,245,-11
+"Tue, Apr 9, 2024",Orlando Magic,106,Houston Rockets,118,1,224,12
+"Tue, Apr 9, 2024",San Antonio Spurs,102,Memphis Grizzlies,87,0,189,-15
+"Tue, Apr 9, 2024",Washington Wizards,121,Minnesota Timberwolves,130,1,251,9
+"Tue, Apr 9, 2024",Sacramento Kings,105,Oklahoma City Thunder,112,1,217,7
+"Tue, Apr 9, 2024",Denver Nuggets,111,Utah Jazz,95,0,206,-16
+"Tue, Apr 9, 2024",Golden State Warriors,134,Los Angeles Lakers,120,0,254,-14
+"Tue, Apr 9, 2024",Los Angeles Clippers,105,Phoenix Suns,92,0,197,-13
+"Tue, Apr 9, 2024",New Orleans Pelicans,110,Portland Trail Blazers,100,0,210,-10
+"Wed, Apr 10, 2024",Memphis Grizzlies,98,Cleveland Cavaliers,110,1,208,12
+"Wed, Apr 10, 2024",Charlotte Hornets,115,Atlanta Hawks,114,0,229,-1
+"Wed, Apr 10, 2024",Toronto Raptors,102,Brooklyn Nets,106,1,208,4
+"Wed, Apr 10, 2024",Dallas Mavericks,111,Miami Heat,92,0,203,-19
+"Wed, Apr 10, 2024",Orlando Magic,99,Milwaukee Bucks,117,1,216,18
+"Wed, Apr 10, 2024",San Antonio Spurs,89,Oklahoma City Thunder,127,1,216,38
+"Wed, Apr 10, 2024",Minnesota Timberwolves,107,Denver Nuggets,116,1,223,9
+"Wed, Apr 10, 2024",Phoenix Suns,124,Los Angeles Clippers,108,0,232,-16
+"Thu, Apr 11, 2024",Chicago Bulls,127,Detroit Pistons,105,0,232,-22
+"Thu, Apr 11, 2024",New York Knicks,118,Boston Celtics,109,0,227,-9
+"Thu, Apr 11, 2024",Houston Rockets,121,Utah Jazz,124,1,245,3
+"Thu, Apr 11, 2024",Golden State Warriors,100,Portland Trail Blazers,92,0,192,-8
+"Thu, Apr 11, 2024",New Orleans Pelicans,135,Sacramento Kings,123,0,258,-12
+"Fri, Apr 12, 2024",Orlando Magic,113,Philadelphia 76ers,125,1,238,12
+"Fri, Apr 12, 2024",Chicago Bulls,129,Washington Wizards,127,0,256,-2
+"Fri, Apr 12, 2024",Charlotte Hornets,98,Boston Celtics,131,1,229,33
+"Fri, Apr 12, 2024",Indiana Pacers,120,Cleveland Cavaliers,129,1,249,9
+"Fri, Apr 12, 2024",Brooklyn Nets,107,New York Knicks,111,1,218,4
+"Fri, Apr 12, 2024",Los Angeles Lakers,123,Memphis Grizzlies,120,0,243,-3
+"Fri, Apr 12, 2024",Toronto Raptors,103,Miami Heat,125,1,228,22
+"Fri, Apr 12, 2024",Atlanta Hawks,106,Minnesota Timberwolves,109,1,215,3
+"Fri, Apr 12, 2024",Milwaukee Bucks,107,Oklahoma City Thunder,125,1,232,18
+"Fri, Apr 12, 2024",Denver Nuggets,120,San Antonio Spurs,121,1,241,1
+"Fri, Apr 12, 2024",Detroit Pistons,107,Dallas Mavericks,89,0,196,-18
+"Fri, Apr 12, 2024",New Orleans Pelicans,114,Golden State Warriors,109,0,223,-5
+"Fri, Apr 12, 2024",Houston Rockets,116,Portland Trail Blazers,107,0,223,-9
+"Fri, Apr 12, 2024",Utah Jazz,110,Los Angeles Clippers,109,0,219,-1
+"Fri, Apr 12, 2024",Phoenix Suns,108,Sacramento Kings,107,0,215,-1
+"Sun, Apr 14, 2024",Washington Wizards,122,Boston Celtics,132,1,254,10
+"Sun, Apr 14, 2024",Charlotte Hornets,120,Cleveland Cavaliers,110,0,230,-10
+"Sun, Apr 14, 2024",Atlanta Hawks,115,Indiana Pacers,157,1,272,42
+"Sun, Apr 14, 2024",Toronto Raptors,103,Miami Heat,118,1,221,15
+"Sun, Apr 14, 2024",Chicago Bulls,119,New York Knicks,120,1,239,1
+"Sun, Apr 14, 2024",Milwaukee Bucks,88,Orlando Magic,113,1,201,25
+"Sun, Apr 14, 2024",Brooklyn Nets,86,Philadelphia 76ers,107,1,193,21
+"Sun, Apr 14, 2024",Utah Jazz,116,Golden State Warriors,123,1,239,7
+"Sun, Apr 14, 2024",Houston Rockets,116,Los Angeles Clippers,105,0,221,-11
+"Sun, Apr 14, 2024",Denver Nuggets,126,Memphis Grizzlies,111,0,237,-15
+"Sun, Apr 14, 2024",Phoenix Suns,125,Minnesota Timberwolves,106,0,231,-19
+"Sun, Apr 14, 2024",Los Angeles Lakers,124,New Orleans Pelicans,108,0,232,-16
+"Sun, Apr 14, 2024",Dallas Mavericks,86,Oklahoma City Thunder,135,1,221,49
+"Sun, Apr 14, 2024",Portland Trail Blazers,82,Sacramento Kings,121,1,203,39
+"Sun, Apr 14, 2024",Detroit Pistons,95,San Antonio Spurs,123,1,218,28
+"Tue, Apr 16, 2024",Los Angeles Lakers,110,New Orleans Pelicans,106,0,216,-4
+"Tue, Apr 16, 2024",Golden State Warriors,94,Sacramento Kings,118,1,212,24
+"Wed, Apr 17, 2024",Miami Heat,104,Philadelphia 76ers,105,1,209,1
+"Wed, Apr 17, 2024",Atlanta Hawks,116,Chicago Bulls,131,1,247,15
+"Fri, Apr 19, 2024",Chicago Bulls,91,Miami Heat,112,1,203,21
+"Fri, Apr 19, 2024",Sacramento Kings,98,New Orleans Pelicans,105,1,203,7
+"Sat, Apr 20, 2024",Orlando Magic,83,Cleveland Cavaliers,97,1,180,14
+"Sat, Apr 20, 2024",Phoenix Suns,95,Minnesota Timberwolves,120,1,215,25
+"Sat, Apr 20, 2024",Philadelphia 76ers,104,New York Knicks,111,1,215,7
+"Sat, Apr 20, 2024",Los Angeles Lakers,103,Denver Nuggets,114,1,217,11
+"Sun, Apr 21, 2024",Miami Heat,94,Boston Celtics,114,1,208,20
+"Sun, Apr 21, 2024",Dallas Mavericks,97,Los Angeles Clippers,109,1,206,12
+"Sun, Apr 21, 2024",Indiana Pacers,94,Milwaukee Bucks,109,1,203,15
+"Sun, Apr 21, 2024",New Orleans Pelicans,92,Oklahoma City Thunder,94,1,186,2
+"Mon, Apr 22, 2024",Orlando Magic,86,Cleveland Cavaliers,96,1,182,10
+"Mon, Apr 22, 2024",Philadelphia 76ers,101,New York Knicks,104,1,205,3
+"Mon, Apr 22, 2024",Los Angeles Lakers,99,Denver Nuggets,101,1,200,2
+"Tue, Apr 23, 2024",Phoenix Suns,93,Minnesota Timberwolves,105,1,198,12
+"Tue, Apr 23, 2024",Indiana Pacers,125,Milwaukee Bucks,108,0,233,-17
+"Tue, Apr 23, 2024",Dallas Mavericks,96,Los Angeles Clippers,93,0,189,-3
+"Wed, Apr 24, 2024",Miami Heat,111,Boston Celtics,101,0,212,-10
+"Wed, Apr 24, 2024",New Orleans Pelicans,92,Oklahoma City Thunder,124,1,216,32
+"Thu, Apr 25, 2024",Cleveland Cavaliers,83,Orlando Magic,121,1,204,38
+"Thu, Apr 25, 2024",New York Knicks,114,Philadelphia 76ers,125,1,239,11
+"Thu, Apr 25, 2024",Denver Nuggets,112,Los Angeles Lakers,105,0,217,-7
+"Fri, Apr 26, 2024",Milwaukee Bucks,118,Indiana Pacers,121,1,239,3
+"Fri, Apr 26, 2024",Los Angeles Clippers,90,Dallas Mavericks,101,1,191,11
+"Fri, Apr 26, 2024",Minnesota Timberwolves,126,Phoenix Suns,109,0,235,-17
+"Sat, Apr 27, 2024",Cleveland Cavaliers,89,Orlando Magic,112,1,201,23
+"Sat, Apr 27, 2024",Oklahoma City Thunder,106,New Orleans Pelicans,85,0,191,-21
+"Sat, Apr 27, 2024",Boston Celtics,104,Miami Heat,84,0,188,-20
+"Sat, Apr 27, 2024",Denver Nuggets,108,Los Angeles Lakers,119,1,227,11
+"Sun, Apr 28, 2024",New York Knicks,97,Philadelphia 76ers,92,0,189,-5
+"Sun, Apr 28, 2024",Los Angeles Clippers,116,Dallas Mavericks,111,0,227,-5
+"Sun, Apr 28, 2024",Milwaukee Bucks,113,Indiana Pacers,126,1,239,13
+"Sun, Apr 28, 2024",Minnesota Timberwolves,122,Phoenix Suns,116,0,238,-6
+"Mon, Apr 29, 2024",Boston Celtics,102,Miami Heat,88,0,190,-14
+"Mon, Apr 29, 2024",Oklahoma City Thunder,97,New Orleans Pelicans,89,0,186,-8
+"Mon, Apr 29, 2024",Los Angeles Lakers,106,Denver Nuggets,108,1,214,2
+"Tue, Apr 30, 2024",Philadelphia 76ers,112,New York Knicks,106,0,218,-6
+"Tue, Apr 30, 2024",Orlando Magic,103,Cleveland Cavaliers,104,1,207,1
+"Tue, Apr 30, 2024",Indiana Pacers,92,Milwaukee Bucks,115,1,207,23

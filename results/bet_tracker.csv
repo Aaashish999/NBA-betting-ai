@@ -1,0 +1,4 @@
+date,home_team,away_team,model_pick,confidence_pct,actual_winner,correct,notes
+2024-03-01,Boston Celtics,Los Angeles Lakers,Boston Celtics,70,Boston Celtics,1,"Strong home record, high confidence"
+2024-03-02,Denver Nuggets,Miami Heat,Denver Nuggets,60,Miami Heat,0,Model was wrong this time
+2024-03-03,Oklahoma City Thunder,Golden State Warriors,Golden State Warriors,53,,,Weak signal - skipped
